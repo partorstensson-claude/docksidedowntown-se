@@ -3,83 +3,168 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dockside Downtown Karlshamn</title>
-<meta name="description" content="Dockside Downtown – bar, napolitansk pizza och grill på Kungsgatan 22 i Karlshamn. Uteservering, öl och drinkar. Ingen bordsbokning – kom förbi.">
+<title>Dockside Downtown Karlshamn – napolitansk pizza, grill &amp; bar</title>
+<meta name="description" content="Dockside Downtown på Kungsgatan 22 i Karlshamn: napolitansk pizza, grill, öl och drinkar. Se menyn med priser och ring 0454-120 90 för avhämtning.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/diavola-800.jpg" imagesrcset="img/diavola-800.jpg 800w, img/diavola-1600.jpg 1600w" imagesizes="100vw" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Dockside Downtown","url":"https://docksidedowntown.se","telephone":"+46454-12090","servesCuisine":["Napolitansk pizza","Grill"],"priceRange":"169–325 kr","address":{"@type":"PostalAddress","streetAddress":"Kungsgatan 22","postalCode":"374 35","addressLocality":"Karlshamn","addressCountry":"SE"},"acceptsReservations":false,"hasMenu":"https://docksidedowntown.se/#meny"}
+</script>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f6efe4,#1b1410);--ink:light-dark(#231912,#f4e9da);--deep:#1b1410;--lamp:#f2b544;--red:#c8372d;--mut:light-dark(#6b5a4a,#bfae98);--card:light-dark(#fffaf2,#261c16)}
+:root{color-scheme:light dark;--bg:light-dark(#f6efe4,#1b1410);--ink:light-dark(#231912,#f4e9da);--deep:#1b1410;--lamp:#f2b544;--red:#c8372d;--mut:light-dark(#6b5a4a,#bfae98);--card:light-dark(#fffaf2,#261c16);--line:light-dark(#e3d6c4,#3a2c22)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:Oswald,Impact,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:auto}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
 a{color:inherit}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.wrap{max-width:1180px;margin:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.hero{background:var(--deep);color:#f4e9da}
-.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(44px,8vw,84px);color:var(--lamp);letter-spacing:.01em}
-.hero h1 span{display:block;color:#f4e9da;font-size:.42em;font-weight:500;margin-top:10px}
-.lead{font-size:19px;max-width:34ch;color:#e5d6c2;margin:18px 0 26px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--lamp);color:#1b1410;font-weight:600;text-decoration:none}
-.btn.o{background:none;color:#f4e9da;border:2px solid #f4e9da55}
+
+/* Hero – riktig bild + en tydlig knapp */
+.hero{position:relative;min-height:min(88svh,760px);display:flex;align-items:flex-end;color:#fff;background:var(--deep)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#1b141022 0%,#1b141055 40%,#1b1410e6 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.kicker{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--lamp);margin:0 0 10px}
+.hero h1{font-size:clamp(48px,9vw,104px);letter-spacing:.01em}
+.lead{font-size:clamp(18px,2.2vw,21px);max-width:38ch;margin:14px 0 26px;color:#f1e6d6}
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--lamp);color:#1b1410;font-weight:700;text-decoration:none;font-size:18px}
+.btn.big{min-height:68px;padding:10px 32px;font-size:21px;box-shadow:0 10px 30px #0006;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;line-height:1.15}
+.btn.big small{font-size:15px;font-weight:600;opacity:.85}
+.btn.o{background:#0000;color:#fff;border:2px solid #ffffff80;font-weight:600}
 .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.pic svg{width:100%;height:auto;display:block}
-@media(max-width:700px){.hg{grid-template-columns:1fr}.pic{order:2}}
-.menu h2,.visit h2{font-size:clamp(32px,4.5vw,44px);margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
-.card{background:var(--card);border-radius:16px;padding:22px}
-.card h3{font-family:Oswald,sans-serif;font-size:22px;margin:0 0 6px;color:var(--red)}
-.card p{margin:0;color:var(--mut)}
-.visit{background:var(--red);color:#fff}
-.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
-.visit h3{font-family:Oswald,sans-serif;font-size:20px;margin:0 0 6px;color:#ffe2a8}
+
+/* Snabbfakta */
+.facts{background:var(--red);color:#fff;padding:16px max(5vw,16px)}
+.facts ul{list-style:none;margin:0 auto;padding:0;max-width:1180px;display:flex;flex-wrap:wrap;gap:8px 28px;font-weight:600}
+.facts a{text-decoration-thickness:1px;text-underline-offset:3px}
+
+/* Meny */
+.menu h2{font-size:clamp(36px,5vw,56px);margin-bottom:6px}
+.menu .sub{color:var(--mut);margin:0 0 clamp(24px,4vw,44px)}
+.sect{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:clamp(20px,4vw,56px);align-items:start;padding-block:clamp(20px,3vw,36px);border-top:1px solid var(--line)}
+.sect.solo{grid-template-columns:1fr}.sect.solo>div{max-width:720px}
+@media(max-width:760px){.sect{grid-template-columns:1fr}}
+.sect h3{font-size:clamp(26px,3vw,34px);color:var(--red);margin-bottom:4px}
+@media(prefers-color-scheme:dark){.sect h3{color:var(--lamp)}}
+.sect .base{color:var(--mut);font-size:15px;margin:2px 0 14px}
+.items{list-style:none;margin:0;padding:0}
+.items li{padding:12px 0;border-bottom:1px dashed var(--line)}
+.items .row{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.items .n{font-family:Oswald,sans-serif;font-size:20px;letter-spacing:.02em;text-transform:uppercase}
+.items .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.items .d{color:var(--mut);margin:2px 0 0;font-size:16px}
+.photo{margin:0;position:sticky;top:20px}
+.photo img{width:100%;height:auto;display:block;border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+.photo figcaption{font-size:14px;color:var(--mut);margin-top:8px}
+.allergy{margin-top:28px;padding:16px 20px;background:var(--card);border-radius:14px;font-weight:600}
+
+/* Besök */
+.visit{background:var(--deep);color:#f4e9da}
+.visit h2{font-size:clamp(32px,4.5vw,48px);margin-bottom:24px;color:var(--lamp)}
+.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px}
+.visit h3{font-size:20px;margin:0 0 6px;color:#ffe2a8}
 .visit p{margin:0}
 footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
 </style>
 </head>
 <body>
-<header class="band hero"><div class="wrap hg">
-  <div>
-    <h1>Dockside Downtown<span>Bar · Pizza · Grill i Karlshamn</span></h1>
-    <p class="lead">Ett hål i väggen där alla känner igen dig. Napolitansk pizza, grill, kall öl och goda drinkar – i baren, i loungen eller ute på gården.</p>
-    <div class="btns"><a class="btn" href="tel:+4645412090">Ring 0454-120 90</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Kungsgatan+22+Karlshamn">Hitta hit</a></div>
-  </div>
-  <div class="pic" aria-hidden="true">
-  <svg viewBox="0 0 400 320">
-    <line x1="200" y1="0" x2="200" y2="58" stroke="#5a4636" stroke-width="3"/>
-    <path d="M150 90 Q200 40 250 90 Z" fill="#3a2a1f"/><ellipse cx="200" cy="92" rx="22" ry="8" fill="#f2b544"/>
-    <path d="M178 96 L90 300 H310 L222 96 Z" fill="#f2b544" opacity=".14"/>
-    <ellipse cx="200" cy="262" rx="150" ry="34" fill="#000" opacity=".35"/>
-    <ellipse cx="200" cy="248" rx="150" ry="36" fill="#6b4a2e"/><ellipse cx="200" cy="242" rx="150" ry="36" fill="#8a6239"/>
-    <ellipse cx="200" cy="236" rx="118" ry="27" fill="#d9a45a"/><ellipse cx="200" cy="234" rx="104" ry="23" fill="#c8372d"/>
-    <g fill="#f6ead3"><ellipse cx="160" cy="228" rx="16" ry="7"/><ellipse cx="228" cy="226" rx="18" ry="7"/><ellipse cx="196" cy="244" rx="15" ry="6"/><ellipse cx="250" cy="242" rx="12" ry="5"/></g>
-    <g fill="#3f7a3a"><ellipse cx="185" cy="224" rx="7" ry="3"/><ellipse cx="214" cy="238" rx="7" ry="3"/><ellipse cx="148" cy="242" rx="6" ry="3"/></g>
-  </svg>
-  </div>
-</div></header>
 
-<section class="band menu"><div class="wrap">
-  <h2>Det här äter och dricker du hos oss</h2>
-  <div class="grid">
-    <div class="card"><h3>Napolitansk pizza</h3><p>Vår största favorit – luftig kant, het ugn, bra råvaror.</p></div>
-    <div class="card"><h3>Från grillen</h3><p>Ryggbiff, steak sandwich, ćevapčići och burgare från varmköket.</p></div>
-    <div class="card"><h3>Charkbricka</h3><p>Att dela till ett glas, i baren eller i loungen.</p></div>
-    <div class="card"><h3>Öl &amp; drinkar</h3><p>Kall öl på fat och drinkar i en liten bar med stor värme.</p></div>
+<header class="hero">
+  <img src="img/diavola-800.jpg" srcset="img/diavola-800.jpg 800w, img/diavola-1600.jpg 1600w" sizes="100vw" width="1600" height="1200" alt="Napolitansk Diavola-pizza med pepperoni, salami, nduja och grön chili, nygräddad med leopardprickig kant" fetchpriority="high">
+  <div class="wrap band">
+    <p class="kicker">Bar · Pizza · Grill · Kungsgatan 22, Karlshamn</p>
+    <h1>Dockside Downtown</h1>
+    <p class="lead">Napolitansk pizza från het ugn, grill, kall öl och goda drinkar. Ät här – eller ring och hämta.</p>
+    <div class="btns">
+      <a class="btn big" href="tel:+4645412090"><span>Beställ avhämtning</span><small>Ring 0454-120 90</small></a>
+      <a class="btn o" href="#meny">Se menyn</a>
+    </div>
   </div>
+</header>
+
+<div class="facts"><ul>
+  <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Dockside+Downtown+Kungsgatan+22+Karlshamn">Kungsgatan 22, Karlshamn</a></li>
+  <li>Ingen bordsbokning – kom förbi</li>
+  <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Dockside+Downtown+Karlshamn">Öppettider på Google</a></li>
+</ul></div>
+
+<main>
+<section class="band menu" id="meny"><div class="wrap">
+  <h2>Menyn</h2>
+  <p class="sub">December 2026 · Alla priser i kronor</p>
+
+  <div class="sect">
+    <div>
+      <h3>Röda pizzor</h3>
+      <p class="base">Tomatsås &amp; Fior di Latte som grund</p>
+      <ul class="items">
+        <li><div class="row"><span class="n">Margherita</span><span class="p">169</span></div><p class="d">Grana Padano, basilika, Pecorino</p></li>
+        <li><div class="row"><span class="n">Capricciosa</span><span class="p">189</span></div><p class="d">Skogschampinjoner, lufttorkad skinka</p></li>
+        <li><div class="row"><span class="n">Diavola</span><span class="p">189</span></div><p class="d">Pepperoni, salami, nduja, grön chili</p></li>
+        <li><div class="row"><span class="n">Gamberi</span><span class="p">229</span></div><p class="d">Scampi, vitlök, chili, rucola, pesto</p></li>
+        <li><div class="row"><span class="n">Manzo</span><span class="p">239</span></div><p class="d">Oxfilé, paprika, rödlök, parmesan</p></li>
+        <li><div class="row"><span class="n">Burrata</span><span class="p">229</span></div><p class="d">Burrata, cocktailtomater, gremolata, lufttorkad skinka, rucola, Pecorino</p></li>
+      </ul>
+    </div>
+    <figure class="photo">
+      <img src="img/burrata.jpg" width="800" height="600" loading="lazy" alt="Burratapizza med krämig burrata, gremolata, lufttorkad skinka och färsk rucola">
+      <figcaption>Burrata – 229 kr</figcaption>
+    </figure>
+  </div>
+
+  <div class="sect solo">
+    <div>
+      <h3>Vita pizzor</h3>
+      <p class="base">Crème fraîche &amp; Fior di Latte som grund</p>
+      <ul class="items">
+        <li><div class="row"><span class="n">Bianco Carbonara</span><span class="p">189</span></div><p class="d">Guanciale, ägg, svartpeppar, Grana Padano, rucola</p></li>
+        <li><div class="row"><span class="n">Fiche e Miele</span><span class="p">189</span></div><p class="d">Chèvre, valnötter, honung, fikon, rucola</p></li>
+        <li><div class="row"><span class="n">Bianco Funghi</span><span class="p">189</span></div><p class="d">Skogschampinjoner, friterad grönkål, tryffelkräm, picklad rödlök. Med salami 219.</p></li>
+        <li><div class="row"><span class="n">Mortadella e Pistacchio</span><span class="p">199</span></div><p class="d">Mortadella, pistagenötter, crème, cocktailtomater, mozzarelline</p></li>
+      </ul>
+      <h3 style="margin-top:28px">Till pizzan</h3>
+      <ul class="items">
+        <li><div class="row"><span class="n">Glutenfri botten</span><span class="p">+35</span></div></li>
+        <li><div class="row"><span class="n">Kantdipp</span><span class="p">25</span></div></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sect">
+    <div>
+      <h3>Från grillen &amp; köket</h3>
+      <p class="base">&nbsp;</p>
+      <ul class="items">
+        <li><div class="row"><span class="n">Grillad ryggbiff</span><span class="p">325</span></div><p class="d">Fransk potatisgratäng eller pommes crispers. Rödvinssås eller pepparsås.</p></li>
+        <li><div class="row"><span class="n">Steak Sandwich</span><span class="p">239</span></div><p class="d">Entrecôte, Gruyère, jalapeño, stekt lök och vitlökssås</p></li>
+        <li><div class="row"><span class="n">Ćevapčići</span><span class="p">219</span></div><p class="d">Pommes crispers, pitabröd, tomat, lök, ajvar och toum</p></li>
+        <li><div class="row"><span class="n">Downtown Grill Burger</span><span class="p">189 / 229</span></div><p class="d">Dressing, sallad, rå lök och cheddar. Pommes crispers, aioli och lökringar. Enkel / dubbel.</p></li>
+      </ul>
+    </div>
+    <figure class="photo">
+      <img src="img/ryggbiff.jpg" width="800" height="600" loading="lazy" alt="Grillad ryggbiff med rödvinssås, grillad tomat och salladslök serverad i baren">
+      <figcaption>Grillad ryggbiff – 325 kr</figcaption>
+    </figure>
+  </div>
+
+  <p class="allergy">Fråga personalen om allergier och ursprung – vi hjälper gärna till.</p>
 </div></section>
+</main>
 
 <section class="band visit" id="besok"><div class="wrap">
   <h2>Kom förbi</h2>
   <div class="vg">
     <div><h3>Adress</h3><p>Kungsgatan 22<br>374 35 Karlshamn</p></div>
-    <div><h3>Telefon</h3><p><a href="tel:+4645412090">0454-120 90</a></p></div>
+    <div><h3>Avhämtning</h3><p><a href="tel:+4645412090">Ring 0454-120 90</a></p></div>
     <div><h3>Bordsbokning</h3><p>Vi tar inte bokningar – kom in, det brukar lösa sig.</p></div>
     <div><h3>Hemleverans</h3><p>Beställ via Foodplanet.</p></div>
     <div><h3>Uteservering</h3><p>På framsidan och på bakgården.</p></div>
-    <div><h3>Öppettider</h3><p>Se aktuella tider på vår Google-profil.</p></div>
+    <div><h3>Öppettider</h3><p>Se aktuella tider på vår <a href="https://www.google.com/maps/search/?api=1&amp;query=Dockside+Downtown+Karlshamn">Google-profil</a>.</p></div>
   </div>
 </div></section>
+
 <footer><div class="wrap">Dockside Downtown drivs av PMT Restaurang AB · Kungsgatan 22, Karlshamn · Systerkrog till <a href="https://docksidevagga.se">Dockside Vägga Mat &amp; Brygga</a></div></footer>
 </body>
 </html>
