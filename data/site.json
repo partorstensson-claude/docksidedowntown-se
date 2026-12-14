@@ -363,27 +363,51 @@
    "items": [
     {
      "name": "Whiskey Sour",
-     "price": "179",
+     "price": "{drink}",
      "sv": "Whiskey, citron och sockerlag – syrlig klassiker.",
      "en": "Whiskey, lemon and syrup – a tart classic."
     },
     {
      "name": "Negroni",
-     "price": "179",
+     "price": "{drink}",
      "sv": "Gin, Campari och röd vermouth. Bitter och balanserad.",
      "en": "Gin, Campari and red vermouth. Bitter and balanced."
     },
     {
      "name": "Bloody Mary",
-     "price": "179",
+     "price": "{drink}",
      "sv": "Vodka, tomatjuice, kryddor och selleri. Söndagens favorit.",
      "en": "Vodka, tomato juice, spices and celery. The Sunday favourite."
     },
     {
      "name": "Aperol Spritz",
-     "price": "179",
+     "price": "{drink}",
      "sv": "Aperol, prosecco och en skvätt soda.",
      "en": "Aperol, prosecco and a splash of soda."
+    },
+    {
+     "name": "Espresso Martini",
+     "price": "{drink}",
+     "sv": "Vodka, kaffelikör och nybryggd espresso.",
+     "en": "Vodka, coffee liqueur and fresh espresso."
+    },
+    {
+     "name": "Paloma",
+     "price": "{drink}",
+     "sv": "Tequila, lime och grapefrukt.",
+     "en": "Tequila, lime and grapefruit."
+    },
+    {
+     "name": "Kiev Mule",
+     "price": "{drink}",
+     "sv": "Vodka, lime och ginger beer.",
+     "en": "Vodka, lime and ginger beer."
+    },
+    {
+     "name": "Hugo Spritz",
+     "price": "{drink}",
+     "sv": "Fläder, prosecco, mynta och lime.",
+     "en": "Elderflower, prosecco, mint and lime."
     },
     {
      "name": "Irish Coffee",
@@ -396,7 +420,7 @@
       "sv": "Groggar",
       "en": "Highballs"
      },
-     "price": "179",
+     "price": "{drink}",
      "sv": "Gin & tonic, rom & cola och andra klassiker – 5 cl.",
      "en": "Gin & tonic, rum & cola and other classics – 5 cl."
     }
@@ -431,20 +455,14 @@
   },
   "shots": {
    "sv": {
-    "title": "Shots",
-    "note": ""
+    "title": "Shots & sprit",
+    "note": "Shots 4 cl · sprit 20 kr/cl"
    },
    "en": {
-    "title": "Shots",
-    "note": ""
+    "title": "Shots & spirits",
+    "note": "Shots 4 cl · spirits 20 SEK/cl"
    },
    "items": [
-    {
-     "name": "Galliano Hotshot",
-     "price": "75",
-     "sv": "",
-     "en": ""
-    },
     {
      "name": "Jägermeister",
      "price": "80",
@@ -456,8 +474,30 @@
      "price": "80",
      "sv": "",
      "en": ""
+    },
+    {
+     "name": "Galliano Hotshot",
+     "price": "80",
+     "sv": "",
+     "en": ""
+    },
+    {
+     "name": "Moranisse",
+     "price": "80",
+     "sv": "",
+     "en": ""
+    },
+    {
+     "name": {
+      "sv": "Sprit, 6 cl",
+      "en": "Spirits, 6 cl"
+     },
+     "price": "120",
+     "sv": "Whisky, rom, gin, vodka med mera – 20 kr/cl.",
+     "en": "Whisky, rum, gin, vodka and more – 20 SEK/cl."
     }
    ]
   }
- }
+ },
+ "drink_price": "179"
 }

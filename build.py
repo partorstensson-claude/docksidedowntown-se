@@ -8,7 +8,8 @@ import json, sys, html, os, datetime
 
 PREVIEW = "--preview" in sys.argv
 SEARCHMETA = '<meta name="claude:search" content="Testversion av hemsidan för Dockside Downtown, en kvarterskrog, grillrestaurang och bar i Karlshamn. Visar meny med priser, grillrätter, dryckeslista, aktuellt, öppettider och hitta hit, på svenska och engelska. Mörk varm färgsättning med restaurangens egna bilder.">\n'
-D = json.load(open(os.path.join(os.path.dirname(__file__) or ".", "data/site.json"), encoding="utf-8"))
+_raw = open(os.path.join(os.path.dirname(__file__) or ".", "data/site.json"), encoding="utf-8").read()
+D = json.loads(_raw.replace("{drink}", json.loads(_raw).get("drink_price", "179")))
 SITE = D["site"]
 TODAY = datetime.date.today().isoformat()
 e = lambda s: html.escape(str(s), quote=True)
