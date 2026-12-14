@@ -112,10 +112,12 @@ def hours_rows(lang):
 def items_html(items, lang, show_suggest=False):
     out = []
     for it in items:
+        if it.get("hidden"): continue
         badge = f' <span class="sug">{T[lang]["suggest"]}</span>' if (it.get("draft_item") and show_suggest) else ""
         desc = it.get(lang, "")
         out.append(f'<li><div class="row"><span class="n">{e(nm(it["name"], lang))}{badge}</span><span class="p">{e(it["price"])}</span></div>'
-                   + (f'<p class="d">{e(desc)}</p>' if desc else "") + "</li>")
+                   + (f'<p class="d">{e(desc)}</p>' if desc else "")
+                   + (f'<p class="sz">{e(it["sizes"][lang])}</p>' if it.get("sizes") and it["sizes"][lang] else "") + "</li>")
     return '<ul class="items">' + "".join(out) + "</ul>"
 
 def schema_restaurant(lang, key):
@@ -151,7 +153,7 @@ def schema_drinks(lang, key):
     for k in ("draft", "wine", "cocktails", "shots", "zero"):
         g = D["drinks"][k]
         secs.append({"@type": "MenuSection", "name": g[lang]["title"], "hasMenuItem": [
-            {"@type": "MenuItem", "name": nm(i["name"], lang), **({"description": i[lang]} if i.get(lang) else {})} for i in g["items"] if not i.get("draft_item")]})
+            {"@type": "MenuItem", "name": nm(i["name"], lang), **({"description": i[lang]} if i.get(lang) else {})} for i in g["items"] if not i.get("draft_item") and not i.get("hidden")]})
     data = {"@context": "https://schema.org", "@type": "Menu", "name": t["drinks_h"] + " – " + D["name"], "url": url(key), "inLanguage": lang,
             "hasMenuSection": secs, "offeredBy": {"@id": SITE + "/#restaurang"}}
     return json.dumps(data, ensure_ascii=False)
@@ -271,7 +273,8 @@ def home(key):
             grill_list.append(it)
     if grill_list:
         grill_cards += '<article class="gc glist">' + items_html(grill_list, lang) + '</article>'
-    draft = "".join(f"<li><b>{e(nm(i['name'], lang))}</b><span>{e(i['price'].split(' / ')[-1])} kr</span></li>" for i in D["drinks"]["draft"]["items"])
+    draft = "".join(f"<li><b>{e(nm(i['name'], lang))}</b><span>{e(i['price'])} kr{' (' + e(i['sizes'][lang]) + ')' if i.get('sizes') and '·' not in i['sizes'][lang] and i['sizes'][lang] else ''}</span></li>" for i in D["drinks"]["draft"]["items"] if not i.get("hidden"))
+    draft_note = e(D["drinks"]["draft"][lang]["note"])
     fp_note = "Beställ via Foodplanet när vi har öppet." if lang == "sv" else "Order via Foodplanet during opening hours."
     deliv = (f'<span class="fp-closed">{fp_note}</span><a class="fp-open" hidden href="{fp}" data-ev="bestall_foodplanet">{t["delivery_t"]}</a>') if fp else e(fp_note)
     fp_btn = f'<a class="btn o fp-open" hidden href="{fp}" data-ev="bestall_foodplanet">{t["order_fp"]}</a>' if fp else ""
@@ -319,7 +322,7 @@ def home(key):
   <div>
     <h2>{t['bar_h']}</h2>
     <p class="sub">{t['bar_lead']}</p>
-    <ul class="taps">{draft}</ul>
+    <p class="base">{draft_note}</p><ul class="taps">{draft}</ul>
     <a class="btn" href="{href(key, dr)}" data-ev="dryckeslista">{t['bar_cta']}</a>
   </div>
   <div class="barpics">

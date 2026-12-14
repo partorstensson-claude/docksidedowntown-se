@@ -267,36 +267,63 @@
   "draft": {
    "sv": {
     "title": "Fatöl",
-    "note": "0,3 / 0,4 / 0,5 l"
+    "note": "Pris för 40 cl – vi har även 33 och 50 cl"
    },
    "en": {
     "title": "Draught beer",
-    "note": "0.3 / 0.4 / 0.5 l"
+    "note": "Price for 40 cl – also available in 33 and 50 cl"
    },
    "items": [
     {
      "name": "Bryggmästarens Premium Gold",
-     "price": "66 / 80 / 89",
-     "sv": "Husets ljusa lager – krispig och lättdrucken.",
-     "en": "Our house lager – crisp and easy-drinking."
+     "price": "80",
+     "sizes": {
+      "sv": "33 cl 66 · 50 cl 89",
+      "en": "33 cl 66 · 50 cl 89"
+     },
+     "sv": "Husets ljusa lager från Åbro – krispig och lättdrucken.",
+     "en": "Our house lager from Åbro – crisp and easy-drinking."
     },
     {
      "name": "Peroni Nastro Azzurro",
-     "price": "79 / 89 / 99",
+     "price": "89",
+     "sizes": {
+      "sv": "33 cl 79 · 50 cl 99",
+      "en": "33 cl 79 · 50 cl 99"
+     },
      "sv": "Italiensk lager. Självklar till pizzan.",
      "en": "Italian lager. The natural match for pizza."
     },
     {
      "name": "Bron IPA",
-     "price": "– / 89 / 99",
-     "sv": "IPA från Åbro med tydlig beska och fruktig humle.",
-     "en": "IPA from Åbro with clear bitterness and fruity hops."
+     "price": "89",
+     "sizes": {
+      "sv": "33 cl 79 · 50 cl 99",
+      "en": "33 cl 79 · 50 cl 99"
+     },
+     "sv": "IPA från Åbro med tydlig beska och fruktig humle. Sista fatet – snart byter vi till FAT21 på den här kranen.",
+     "en": "IPA from Åbro with clear bitterness and fruity hops. Last keg – FAT21 is coming to this tap soon."
+    },
+    {
+     "name": "FAT21",
+     "price": "",
+     "hidden": true,
+     "sizes": {
+      "sv": "",
+      "en": ""
+     },
+     "sv": "Ljus lager från Åbro, 5 %.",
+     "en": "Pale lager from Åbro, 5%."
     },
     {
      "name": "Murphy's Irish Stout",
-     "price": "– / – / 99",
-     "sv": "Krämig stout från Cork.",
-     "en": "Creamy stout from Cork."
+     "price": "99",
+     "sizes": {
+      "sv": "50 cl",
+      "en": "50 cl"
+     },
+     "sv": "Krämig irländsk stout från Cork.",
+     "en": "Creamy Irish stout from Cork."
     }
    ]
   },
@@ -499,5 +526,5 @@
    ]
   }
  },
- "drink_price": "179"
+ "drink_price": "159"
 }

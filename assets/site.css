@@ -86,6 +86,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lamp);outline-offse
 .items li{padding:12px 0;border-bottom:1px dashed var(--line)}
 .items .n{font-family:Oswald,sans-serif;font-size:20px;letter-spacing:.02em;text-transform:uppercase}
 .items .d{color:var(--mut);margin:2px 0 0;font-size:16px}
+.items .sz{margin:4px 0 0;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
 .sug{font:600 12px/1 "Source Sans 3",sans-serif;letter-spacing:.04em;background:var(--lamp);color:#1b1410;border-radius:6px;padding:3px 6px;vertical-align:middle;text-transform:none}
 .photo{margin:0;position:sticky;top:76px}
 @media(max-width:760px){.photo{position:static}}
