@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://docksidedowntown.se/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <image:image><image:loc>https://docksidedowntown.se/img/diavola-1600.jpg</image:loc></image:image>
-    <image:image><image:loc>https://docksidedowntown.se/img/burrata.jpg</image:loc></image:image>
-    <image:image><image:loc>https://docksidedowntown.se/img/ryggbiff.jpg</image:loc></image:image>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://docksidedowntown.se/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="sv" href="https://docksidedowntown.se/"/><xhtml:link rel="alternate" hreflang="en" href="https://docksidedowntown.se/en/"/></url>
+  <url><loc>https://docksidedowntown.se/dryck/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="sv" href="https://docksidedowntown.se/dryck/"/><xhtml:link rel="alternate" hreflang="en" href="https://docksidedowntown.se/en/drinks/"/></url>
+  <url><loc>https://docksidedowntown.se/en/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="sv" href="https://docksidedowntown.se/"/><xhtml:link rel="alternate" hreflang="en" href="https://docksidedowntown.se/en/"/></url>
+  <url><loc>https://docksidedowntown.se/en/drinks/</loc><lastmod>2026-12-14</lastmod><xhtml:link rel="alternate" hreflang="sv" href="https://docksidedowntown.se/dryck/"/><xhtml:link rel="alternate" hreflang="en" href="https://docksidedowntown.se/en/drinks/"/></url>
 </urlset>

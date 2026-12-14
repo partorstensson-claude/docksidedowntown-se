@@ -1,0 +1,404 @@
+{
+ "_info": "ENDA STÄLLET ATT ÄNDRA. Kör sedan: python3 build.py. Priser i kronor. Lämna ett fält tomt (\"\") för att dölja det.",
+ "site": "https://docksidedowntown.se",
+ "name": "Dockside Downtown",
+ "slogan": "Where everybody knows your name.",
+ "company": "PMT Restaurang AB",
+ "phone_display": "0454-120 90",
+ "phone_tel": "+4645412090",
+ "phone_schema": "+46454-12090",
+ "street": "Kungsgatan 22",
+ "postal": "374 35",
+ "city": "Karlshamn",
+ "region": "Blekinge",
+ "maps": "https://maps.google.com/maps?cid=3820961559822176446",
+ "foodplanet_url": "",
+ "instagram": "",
+ "facebook": "",
+ "sister_url": "https://docksidevagga.se",
+ "ga_id": "G-M24EDD5YHS",
+ "menu_month": {
+  "sv": "December 2026",
+  "en": "December 2026"
+ },
+ "drinks_updated": {
+  "sv": "December 2026",
+  "en": "December 2026"
+ },
+ "hours": [
+  {
+   "day": "Wednesday",
+   "sv": "Onsdag",
+   "en": "Wednesday",
+   "open": "17:00",
+   "close": "22:00"
+  },
+  {
+   "day": "Thursday",
+   "sv": "Torsdag",
+   "en": "Thursday",
+   "open": "17:00",
+   "close": "20:00"
+  },
+  {
+   "day": "Friday",
+   "sv": "Fredag",
+   "en": "Friday",
+   "open": "15:00",
+   "close": "22:00"
+  },
+  {
+   "day": "Saturday",
+   "sv": "Lördag",
+   "en": "Saturday",
+   "open": "12:00",
+   "close": "22:00"
+  },
+  {
+   "day": "Sunday",
+   "sv": "Söndag",
+   "en": "Sunday",
+   "open": "12:00",
+   "close": "16:00"
+  }
+ ],
+ "closed": {
+  "sv": "Måndag–tisdag stängt",
+  "en": "Closed Monday–Tuesday"
+ },
+ "news": [
+  {
+   "sv": {
+    "title": "Presentkort – årets julklapp",
+    "text": "Ge bort en kväll på Downtown. Presentkort på valfritt belopp köper du i kassan när vi har öppet."
+   },
+   "en": {
+    "title": "Gift cards",
+    "text": "Give someone an evening at Downtown. Gift cards for any amount – buy one at the bar when we're open."
+   },
+   "img": "door"
+  }
+ ],
+ "menu": [
+  {
+   "id": "roda",
+   "sv": {
+    "title": "Röda pizzor",
+    "base": "Tomatsås & Fior di Latte som grund"
+   },
+   "en": {
+    "title": "Red pizzas",
+    "base": "Tomato sauce & Fior di Latte base"
+   },
+   "img": "burrata",
+   "img_alt": {
+    "sv": "Burratapizza med krämig burrata, gremolata, lufttorkad skinka och rucola",
+    "en": "Burrata pizza with creamy burrata, gremolata, cured ham and rocket"
+   },
+   "items": [
+    {
+     "name": "Margherita",
+     "price": "169",
+     "sv": "Grana Padano, basilika, Pecorino",
+     "en": "Grana Padano, basil, Pecorino"
+    },
+    {
+     "name": "Capricciosa",
+     "price": "189",
+     "sv": "Skogschampinjoner, lufttorkad skinka",
+     "en": "Wild mushrooms, cured ham"
+    },
+    {
+     "name": "Diavola",
+     "price": "189",
+     "sv": "Pepperoni, salami, nduja, grön chili",
+     "en": "Pepperoni, salami, nduja, green chili"
+    },
+    {
+     "name": "Gamberi",
+     "price": "229",
+     "sv": "Scampi, vitlök, chili, rucola, pesto",
+     "en": "Scampi, garlic, chili, rocket, pesto"
+    },
+    {
+     "name": "Manzo",
+     "price": "239",
+     "sv": "Oxfilé, paprika, rödlök, parmesan",
+     "en": "Beef tenderloin, bell pepper, red onion, parmesan"
+    },
+    {
+     "name": "Burrata",
+     "price": "229",
+     "sv": "Burrata, cocktailtomater, gremolata, lufttorkad skinka, rucola, Pecorino",
+     "en": "Burrata, cherry tomatoes, gremolata, cured ham, rocket, Pecorino"
+    }
+   ]
+  },
+  {
+   "id": "vita",
+   "sv": {
+    "title": "Vita pizzor",
+    "base": "Crème fraîche & Fior di Latte som grund"
+   },
+   "en": {
+    "title": "White pizzas",
+    "base": "Crème fraîche & Fior di Latte base"
+   },
+   "items": [
+    {
+     "name": "Bianco Carbonara",
+     "price": "189",
+     "sv": "Guanciale, ägg, svartpeppar, Grana Padano, rucola",
+     "en": "Guanciale, egg, black pepper, Grana Padano, rocket"
+    },
+    {
+     "name": "Fiche e Miele",
+     "price": "189",
+     "sv": "Chèvre, valnötter, honung, fikon, rucola",
+     "en": "Goat's cheese, walnuts, honey, figs, rocket"
+    },
+    {
+     "name": "Bianco Funghi",
+     "price": "189",
+     "sv": "Skogschampinjoner, friterad grönkål, tryffelkräm, picklad rödlök. Med salami 219.",
+     "en": "Wild mushrooms, crispy kale, truffle cream, pickled red onion. With salami 219."
+    },
+    {
+     "name": "Mortadella e Pistacchio",
+     "price": "199",
+     "sv": "Mortadella, pistagenötter, crème, cocktailtomater, mozzarelline",
+     "en": "Mortadella, pistachios, crème, cherry tomatoes, mozzarelline"
+    }
+   ]
+  },
+  {
+   "id": "tillbehor",
+   "sv": {
+    "title": "Till pizzan",
+    "base": ""
+   },
+   "en": {
+    "title": "Pizza extras",
+    "base": ""
+   },
+   "items": [
+    {
+     "name": {
+      "sv": "Glutenfri botten",
+      "en": "Gluten-free base"
+     },
+     "price": "+35",
+     "sv": "",
+     "en": ""
+    },
+    {
+     "name": {
+      "sv": "Kantdipp",
+      "en": "Crust dip"
+     },
+     "price": "25",
+     "sv": "",
+     "en": ""
+    }
+   ]
+  }
+ ],
+ "grill": {
+  "sv": {
+   "title": "Från grillen",
+   "lead": "Ryggbiff, steak sandwich, ćevapčići och burgare från grillen i varmköket."
+  },
+  "en": {
+   "title": "From the grill",
+   "lead": "Sirloin, steak sandwich, ćevapčići and burgers from our kitchen grill."
+  },
+  "items": [
+   {
+    "name": {
+     "sv": "Grillad ryggbiff",
+     "en": "Grilled sirloin"
+    },
+    "price": "325",
+    "sv": "Fransk potatisgratäng eller pommes crispers. Rödvinssås eller pepparsås.",
+    "en": "Potato gratin or crispy fries. Red wine sauce or pepper sauce.",
+    "img": "ryggbiff",
+    "img_alt": {
+     "sv": "Grillad ryggbiff med rödvinssås och grillad tomat",
+     "en": "Grilled sirloin with red wine sauce and grilled tomato"
+    }
+   },
+   {
+    "name": "Steak Sandwich",
+    "price": "239",
+    "sv": "Entrecôte, Gruyère, jalapeño, stekt lök och vitlökssås",
+    "en": "Rib-eye, Gruyère, jalapeño, fried onion and garlic sauce"
+   },
+   {
+    "name": "Ćevapčići",
+    "price": "219",
+    "sv": "Pommes crispers, pitabröd, tomat, lök, ajvar och toum",
+    "en": "Crispy fries, pita, tomato, onion, ajvar and toum"
+   },
+   {
+    "name": "Downtown Grill Burger",
+    "price": "189 / 229",
+    "sv": "Dressing, sallad, rå lök och cheddar. Pommes crispers, aioli och lökringar. Enkel / dubbel.",
+    "en": "Dressing, lettuce, raw onion and cheddar. Crispy fries, aioli and onion rings. Single / double.",
+    "img": "burgers",
+    "img_alt": {
+     "sv": "Två Downtown-burgare med lökringar och pommes",
+     "en": "Two Downtown burgers with onion rings and fries"
+    }
+   }
+  ]
+ },
+ "drinks": {
+  "draft": {
+   "sv": {
+    "title": "Fatöl",
+    "note": "0,3 / 0,4 / 0,5 l"
+   },
+   "en": {
+    "title": "Draught beer",
+    "note": "0.3 / 0.4 / 0.5 l"
+   },
+   "items": [
+    {
+     "name": "Bryggmästarens Premium Gold",
+     "price": "66 / 80 / 89",
+     "sv": "Husets ljusa lager – krispig och lättdrucken.",
+     "en": "Our house lager – crisp and easy-drinking."
+    },
+    {
+     "name": "Peroni Nastro Azzurro",
+     "price": "79 / 89 / 99",
+     "sv": "Italiensk lager. Självklar till pizzan.",
+     "en": "Italian lager. The natural match for pizza."
+    },
+    {
+     "name": "Bron IPA",
+     "price": "– / 89 / 99",
+     "sv": "IPA från Åbro med tydlig beska och fruktig humle.",
+     "en": "IPA from Åbro with clear bitterness and fruity hops."
+    },
+    {
+     "name": "Murphy's Irish Stout",
+     "price": "– / – / 99",
+     "sv": "Krämig stout från Cork.",
+     "en": "Creamy stout from Cork."
+    }
+   ]
+  },
+  "wine": {
+   "sv": {
+    "title": "Husets viner & bubbel",
+    "note": "Glas 18,7 cl / flaska"
+   },
+   "en": {
+    "title": "House wines & bubbles",
+    "note": "Glass 18.7 cl / bottle"
+   },
+   "items": [
+    {
+     "name": {
+      "sv": "Husets röda",
+      "en": "House red"
+     },
+     "price": "109 / 399",
+     "sv": "",
+     "en": ""
+    },
+    {
+     "name": {
+      "sv": "Husets vita",
+      "en": "House white"
+     },
+     "price": "109",
+     "sv": "",
+     "en": ""
+    },
+    {
+     "name": "Mio Passo",
+     "price": "129 / 499",
+     "sv": "",
+     "en": ""
+    },
+    {
+     "name": {
+      "sv": "Bubbel, liten flaska 20 cl",
+      "en": "Bubbles, small bottle 20 cl"
+     },
+     "price": "129",
+     "sv": "",
+     "en": ""
+    }
+   ]
+  },
+  "cocktails": {
+   "sv": {
+    "title": "Drinkar",
+    "note": "Alla drinkar 179 kr"
+   },
+   "en": {
+    "title": "Cocktails",
+    "note": "All cocktails 179 SEK"
+   },
+   "items": [
+    {
+     "name": "Jalapeño Margarita",
+     "price": "179",
+     "sv": "Tequila, lime och en spark jalapeño.",
+     "en": "Tequila, lime and a kick of jalapeño.",
+     "draft_item": true
+    },
+    {
+     "name": "Gin Sour",
+     "price": "179",
+     "sv": "Gin, citron och sockerlag – frisk och syrlig.",
+     "en": "Gin, lemon and syrup – fresh and tart.",
+     "draft_item": true
+    },
+    {
+     "name": "Bloody Mary",
+     "price": "179",
+     "sv": "Vodka, tomatjuice, kryddor och selleri.",
+     "en": "Vodka, tomato juice, spices and celery.",
+     "draft_item": true
+    },
+    {
+     "name": "Irish Coffee",
+     "price": "159",
+     "sv": "Whiskey, kaffe och lättvispad grädde.",
+     "en": "Whiskey, coffee and lightly whipped cream."
+    }
+   ]
+  },
+  "zero": {
+   "sv": {
+    "title": "Alkoholfritt",
+    "note": ""
+   },
+   "en": {
+    "title": "Alcohol-free",
+    "note": ""
+   },
+   "items": [
+    {
+     "name": "Peroni 0,0 %",
+     "price": "59",
+     "sv": "Alkoholfri italiensk lager, 33 cl.",
+     "en": "Alcohol-free Italian lager, 33 cl."
+    },
+    {
+     "name": {
+      "sv": "Läsk / vatten",
+      "en": "Soft drinks / water"
+     },
+     "price": "37",
+     "sv": "",
+     "en": ""
+    }
+   ]
+  }
+ }
+}
