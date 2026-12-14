@@ -66,6 +66,13 @@ a{color:inherit}
 .vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px}
 .visit h3{font-size:20px;margin:0 0 6px;color:#ffe2a8}
 .visit p{margin:0}
+/* Presentkort */
+.gift{background:var(--card);border-bottom:1px solid var(--line)}
+.gift .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.gift h2{font-size:clamp(30px,4.2vw,46px);color:var(--red)}
+@media(prefers-color-scheme:dark){.gift h2{color:var(--lamp)}}
+.gift p{margin:8px 0 0;max-width:52ch;font-size:18px}
+.gift .tag{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;background:var(--red);color:#fff;border-radius:14px;padding:14px 22px;font-size:20px;line-height:1.2;text-align:center}
 footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
 </style>
 </head>
@@ -88,7 +95,16 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
   <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Dockside+Downtown+Kungsgatan+22+Karlshamn">Kungsgatan 22, Karlshamn</a></li>
   <li>Ingen bordsbokning – kom förbi</li>
   <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Dockside+Downtown+Karlshamn">Öppettider på Google</a></li>
+  <li><a href="#presentkort">Presentkort – årets julklapp</a></li>
 </ul></div>
+
+<section class="band gift" id="presentkort"><div class="wrap">
+  <div>
+    <h2>Ge bort en kväll på Downtown</h2>
+    <p>Presentkort på valfritt belopp – pizza, grill, öl och drinkar för den som har allt. Köp direkt i kassan när vi har öppet.</p>
+  </div>
+  <div class="tag">Presentkort<br>valfritt belopp</div>
+</div></section>
 
 <main>
 <section class="band menu" id="meny"><div class="wrap">
