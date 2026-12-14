@@ -3,8 +3,10 @@
 @font-face{font-family:Oswald;font-weight:700;font-display:swap;src:url(fonts/oswald-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
 @font-face{font-family:Oswald;font-weight:500;font-display:swap;src:url(fonts/oswald-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:Oswald;font-weight:700;font-display:swap;src:url(fonts/oswald-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:"Source Sans 3";font-weight:600;font-display:swap;src:url(fonts/source-sans-3-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Source Sans 3";font-weight:600;font-display:swap;src:url(fonts/source-sans-3-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Source Sans 3";font-weight:600;font-display:swap;src:url(fonts/source-sans-3-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+2C60-2C7F,U+A720-A7FF}
 
 :root{color-scheme:light dark;--bg:light-dark(#f6efe4,#1b1410);--ink:light-dark(#231912,#f4e9da);--deep:#1b1410;--lamp:#f2b544;--red:#c8372d;--mut:light-dark(#6b5a4a,#bfae98);--card:light-dark(#fffaf2,#261c16);--line:light-dark(#e3d6c4,#3a2c22);--head:light-dark(#c8372d,#f2b544)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -28,7 +30,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--lamp);outline-offse
 .links{display:flex;gap:4px 18px;flex-wrap:wrap;justify-content:flex-end;font-weight:600}
 .links a{text-decoration:none;padding:10px 2px;min-height:44px;display:inline-flex;align-items:center}
 .links a:hover{color:var(--lamp)}
-@media(max-width:700px){.links a:not(:last-child){display:none}}
+@media(max-width:700px){.links>a{display:none}}
 
 /* Hero */
 .hero{position:relative;min-height:min(86svh,760px);display:flex;align-items:flex-end;color:#fff;background:var(--deep)}
@@ -133,3 +135,12 @@ footer{padding:22px max(5vw,16px) 22px;font-size:14px;color:var(--mut)}
 #ck button{min-height:44px;padding:0 20px;border-radius:999px;font:inherit;font-weight:700;cursor:pointer}
 #ck-yes{border:0;background:var(--lamp);color:#1b1410}
 #ck-no{border:2px solid #ffffff80;background:transparent;color:#fff}
+
+/* Språkväljare */
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 4px;font-weight:600}
+.lang summary::-webkit-details-marker{display:none}
+.lang svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6}
+.lang ul{position:absolute;right:0;top:100%;margin:6px 0 0;padding:6px;list-style:none;background:#1b1410;border:1px solid #3a2c22;border-radius:12px;min-width:160px;box-shadow:0 10px 30px #0008;z-index:60}
+.lang li a{display:flex;min-height:44px;align-items:center;padding:0 12px;border-radius:8px;text-decoration:none}
+.lang li a:hover,.lang li a[aria-current]{background:#2c2019;color:var(--lamp)}
