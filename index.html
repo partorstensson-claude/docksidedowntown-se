@@ -42,6 +42,7 @@ a{color:inherit}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#1b141022 0%,#1b141055 40%,#1b1410e6 100%)}
 .hero .wrap{position:relative;z-index:1;width:100%}
+.hero img.logo{position:static;inset:auto;display:block;width:clamp(110px,16vw,150px);height:auto;object-fit:contain;margin:0 0 14px}
 .kicker{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--lamp);margin:0 0 10px}
 .hero h1{font-size:clamp(48px,9vw,104px);letter-spacing:.01em}
 .lead{font-size:clamp(18px,2.2vw,21px);max-width:38ch;margin:14px 0 26px;color:#f1e6d6}
@@ -98,6 +99,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mut)}
 <header class="hero">
   <img src="img/diavola-800.jpg" srcset="img/diavola-800.jpg 800w, img/diavola-1600.jpg 1600w" sizes="100vw" width="1600" height="1200" alt="Napolitansk Diavola-pizza med pepperoni, salami, nduja och grön chili, nygräddad med leopardprickig kant" fetchpriority="high">
   <div class="wrap band">
+    <img class="logo" src="img/logo-vit.png" width="360" height="414" alt="Dockside DownTown logotyp">
     <p class="kicker">Bar · Pizza · Grill · Kungsgatan 22, Karlshamn</p>
     <h1>Dockside Downtown</h1>
     <p class="lead">Napolitansk pizza från het ugn, grill, kall öl och goda drinkar. Ät här – eller ring och hämta.</p>
