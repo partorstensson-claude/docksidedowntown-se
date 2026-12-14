@@ -58,6 +58,12 @@ T = {
    desc_drinks="Drinks list at Dockside Downtown, Kungsgatan 22, Karlshamn: four draught beers, house wines and bubbles, cocktails and alcohol-free – with prices."),
 }
 
+HOURS_JS = """  var H=%s;
+  try{var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Stockholm'})),d=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][now.getDay()],m=now.getHours()*60+now.getMinutes();
+  var open=H.some(function(h){if(h[0]!==d)return false;var o=h[1].split(':'),c=h[2].split(':');return m>=o[0]*60+ +o[1]&&m<c[0]*60+ +c[1]-15});
+  document.querySelectorAll('.fp-open').forEach(function(a){a.hidden=!open});document.querySelectorAll('.fp-closed').forEach(function(a){a.hidden=open});}catch(e){}
+"""
+
 def url(key):  # absolute URL for canonical/hreflang
     return SITE + "/" + PAGES[key][1]
 
@@ -141,7 +147,7 @@ def schema_restaurant(lang, key):
 def schema_drinks(lang, key):
     t = T[lang]
     secs = []
-    for k in ("draft", "wine", "cocktails", "zero"):
+    for k in ("draft", "wine", "cocktails", "shots", "zero"):
         g = D["drinks"][k]
         secs.append({"@type": "MenuSection", "name": g[lang]["title"], "hasMenuItem": [
             {"@type": "MenuItem", "name": nm(i["name"], lang), **({"description": i[lang]} if i.get(lang) else {})} for i in g["items"] if not i.get("draft_item")]})
@@ -203,6 +209,7 @@ def bottomnav(key):
 
 def footer(key):
     lang = PAGES[key][0]; t = T[lang]
+    hj = HOURS_JS % json.dumps([[h["day"], h["open"], h["close"]] for h in D["hours"]])
     return f"""<footer><div class="wrap">{e(D['name'])} {t['foot']} {e(D['company'])} · {e(D['street'])}, {e(D['city'])} · <a href="tel:{D['phone_tel']}">{e(D['phone_display'])}</a> · {t['sister']} <a href="{D['sister_url']}" data-ev="systerkrog">{t['sister_name']}</a></div></footer>
 <div id="ck" role="dialog" aria-live="polite" aria-label="Cookies" hidden>
   <p>{t['ck_text']}</p>
@@ -234,7 +241,7 @@ def footer(key):
     else if(h.indexOf('google.com/maps')>-1) track('vagbeskrivning',l);
     else if(h.indexOf('foodplanet')>-1) track('bestall_foodplanet',l);
   }});
-  var c=get();
+{hj}  var c=get();
   if(c==='yes') load(); else if(c!=='no') box.hidden=false;
   document.getElementById('ck-yes').onclick=function(){{set('yes');box.hidden=true;load();}};
   document.getElementById('ck-no').onclick=function(){{set('no');box.hidden=true;}};
@@ -264,8 +271,9 @@ def home(key):
     if grill_list:
         grill_cards += '<article class="gc glist">' + items_html(grill_list, lang) + '</article>'
     draft = "".join(f"<li><b>{e(nm(i['name'], lang))}</b><span>{e(i['price'].split(' / ')[-1])} kr</span></li>" for i in D["drinks"]["draft"]["items"])
-    deliv = f'<a href="{fp}" data-ev="bestall_foodplanet">{t["delivery_t"]}</a>' if fp else e(t["delivery_t"])
-    fp_btn = f'<a class="btn o" href="{fp}" data-ev="bestall_foodplanet">{t["order_fp"]}</a>' if fp else ""
+    fp_note = "Beställ via Foodplanet när vi har öppet." if lang == "sv" else "Order via Foodplanet during opening hours."
+    deliv = (f'<span class="fp-closed">{fp_note}</span><a class="fp-open" hidden href="{fp}" data-ev="bestall_foodplanet">{t["delivery_t"]}</a>') if fp else e(fp_note)
+    fp_btn = f'<a class="btn o fp-open" hidden href="{fp}" data-ev="bestall_foodplanet">{t["order_fp"]}</a>' if fp else ""
     return head(key, t["title_home"], t["desc_home"], "diavola-1600.jpg", schema_restaurant(lang, key)) + topnav(key) + f"""
 <header class="hero">
   {pic(r, 'diavola', 'Napolitansk Diavola-pizza nygräddad med leopardprickig kant' if lang=='sv' else 'Neapolitan Diavola pizza, fresh from the oven', sizes='100vw', cls='bg', eager=True)}
@@ -337,9 +345,9 @@ def drinks(key):
     lang = PAGES[key][0]; t = T[lang]; r = root(key); home = "home_" + lang
     secs = ""
     pics = {"draft": ("tap-murphys", "Ölkran med Murphy's Irish Stout" if lang == "sv" else "Murphy's Irish Stout tap"),
-            "cocktails": ("drinks", "Två drinkar med grapefrukt på en bricka i baren" if lang == "sv" else "Two grapefruit cocktails on a bar tray"),
+            "cocktails": ("bloody-mary", "Två Bloody Mary med selleri i baren" if lang == "sv" else "Two Bloody Marys with celery at the bar"),
             "wine": ("bar-sign", "Upplyst BAR-skylt under hyllan med öl" if lang == "sv" else "Lit BAR sign beneath a shelf of beers")}
-    for k in ("draft", "wine", "cocktails", "zero"):
+    for k in ("draft", "wine", "cocktails", "shots", "zero"):
         g = D["drinks"][k]
         note = f'<p class="base">{e(g[lang]["note"])}</p>' if g[lang]["note"] else ""
         photo = f'<figure class="photo">{pic(r, pics[k][0], pics[k][1])}</figure>' if k in pics else ""

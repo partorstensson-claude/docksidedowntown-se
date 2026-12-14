@@ -69,6 +69,17 @@
  "news": [
   {
    "sv": {
+    "title": "Sunday Funday",
+    "text": "Söndagar 12–16: napolitansk pizza och en riktig Bloody Mary. Slå dig ner i baren – eller ring och hämta."
+   },
+   "en": {
+    "title": "Sunday Funday",
+    "text": "Sundays 12–4 pm: Neapolitan pizza and a proper Bloody Mary. Grab a seat at the bar – or call for takeaway."
+   },
+   "img": "bloody-mary"
+  },
+  {
+   "sv": {
     "title": "Presentkort – årets julklapp",
     "text": "Ge bort en kväll på Downtown. Presentkort på valfritt belopp köper du i kassan när vi har öppet."
    },
@@ -292,84 +303,102 @@
   "wine": {
    "sv": {
     "title": "Husets viner & bubbel",
-    "note": "Glas 18,7 cl / flaska"
+    "note": "Glas 18,7 cl / flaska 75 cl"
    },
    "en": {
     "title": "House wines & bubbles",
-    "note": "Glass 18.7 cl / bottle"
+    "note": "Glass 18.7 cl / bottle 75 cl"
    },
    "items": [
     {
      "name": {
-      "sv": "Husets röda",
-      "en": "House red"
+      "sv": "Montgravet rött",
+      "en": "Montgravet red"
      },
      "price": "109 / 399",
-     "sv": "",
-     "en": ""
+     "sv": "Husets röda. Smakrikt och fruktigt med mörka bär och lång eftersmak.",
+     "en": "House red. Full-flavoured and fruity with dark berries and a long finish."
     },
     {
      "name": {
-      "sv": "Husets vita",
-      "en": "House white"
+      "sv": "Montgravet vitt",
+      "en": "Montgravet white"
      },
-     "price": "109",
-     "sv": "",
-     "en": ""
-    },
-    {
-     "name": "Mio Passo",
-     "price": "129 / 499",
-     "sv": "",
-     "en": ""
+     "price": "109 / 399",
+     "sv": "Husets vita. Torrt, friskt och smakrikt med inslag av tropisk frukt.",
+     "en": "House white. Dry, fresh and flavourful with notes of tropical fruit."
     },
     {
      "name": {
-      "sv": "Bubbel, liten flaska 20 cl",
-      "en": "Bubbles, small bottle 20 cl"
+      "sv": "Montgravet rosé",
+      "en": "Montgravet rosé"
      },
-     "price": "129",
-     "sv": "",
-     "en": ""
+     "price": "109 / 399",
+     "sv": "Husets rosé. Torr, mycket frisk och bärig med mineralton.",
+     "en": "House rosé. Dry, very fresh and berry-led with a mineral touch."
+    },
+    {
+     "name": "Baron de Ley",
+     "price": "– / 499",
+     "sv": "Rioja från Baron de Ley. Finns alltid – på flaska.",
+     "en": "Rioja from Baron de Ley. Always in stock – by the bottle."
+    },
+    {
+     "name": "Prosecco",
+     "price": "129 / 399",
+     "sv": "Liten flaska 20 cl / hel flaska 75 cl.",
+     "en": "Small bottle 20 cl / full bottle 75 cl."
     }
    ]
   },
   "cocktails": {
    "sv": {
     "title": "Drinkar",
-    "note": "Alla drinkar 179 kr"
+    "note": ""
    },
    "en": {
     "title": "Cocktails",
-    "note": "All cocktails 179 SEK"
+    "note": ""
    },
    "items": [
     {
-     "name": "Jalapeño Margarita",
+     "name": "Whiskey Sour",
      "price": "179",
-     "sv": "Tequila, lime och en spark jalapeño.",
-     "en": "Tequila, lime and a kick of jalapeño.",
-     "draft_item": true
+     "sv": "Whiskey, citron och sockerlag – syrlig klassiker.",
+     "en": "Whiskey, lemon and syrup – a tart classic."
     },
     {
-     "name": "Gin Sour",
+     "name": "Negroni",
      "price": "179",
-     "sv": "Gin, citron och sockerlag – frisk och syrlig.",
-     "en": "Gin, lemon and syrup – fresh and tart.",
-     "draft_item": true
+     "sv": "Gin, Campari och röd vermouth. Bitter och balanserad.",
+     "en": "Gin, Campari and red vermouth. Bitter and balanced."
     },
     {
      "name": "Bloody Mary",
      "price": "179",
-     "sv": "Vodka, tomatjuice, kryddor och selleri.",
-     "en": "Vodka, tomato juice, spices and celery.",
-     "draft_item": true
+     "sv": "Vodka, tomatjuice, kryddor och selleri. Söndagens favorit.",
+     "en": "Vodka, tomato juice, spices and celery. The Sunday favourite."
+    },
+    {
+     "name": "Aperol Spritz",
+     "price": "179",
+     "sv": "Aperol, prosecco och en skvätt soda.",
+     "en": "Aperol, prosecco and a splash of soda."
     },
     {
      "name": "Irish Coffee",
      "price": "159",
      "sv": "Whiskey, kaffe och lättvispad grädde.",
      "en": "Whiskey, coffee and lightly whipped cream."
+    },
+    {
+     "name": {
+      "sv": "Groggar",
+      "en": "Highballs"
+     },
+     "price": "179",
+     "sv": "Gin & tonic, rom & cola och andra klassiker – 5 cl.",
+     "en": "Gin & tonic, rum & cola and other classics – 5 cl."
     }
    ]
   },
@@ -395,6 +424,36 @@
       "en": "Soft drinks / water"
      },
      "price": "37",
+     "sv": "",
+     "en": ""
+    }
+   ]
+  },
+  "shots": {
+   "sv": {
+    "title": "Shots",
+    "note": ""
+   },
+   "en": {
+    "title": "Shots",
+    "note": ""
+   },
+   "items": [
+    {
+     "name": "Galliano Hotshot",
+     "price": "75",
+     "sv": "",
+     "en": ""
+    },
+    {
+     "name": "Jägermeister",
+     "price": "80",
+     "sv": "",
+     "en": ""
+    },
+    {
+     "name": "Gammeldansk",
+     "price": "80",
      "sv": "",
      "en": ""
     }

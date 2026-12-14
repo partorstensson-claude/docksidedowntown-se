@@ -56,7 +56,7 @@
 
 <section class="band newsband" id="aktuellt"><div class="wrap">
   <h2>What's on</h2>
-  <div class="ng"><article class="news"><picture><source type="image/webp" srcset="../img/door-800.webp 800w, ../img/door-1600.webp 1600w" sizes="(max-width:760px) 100vw, 30vw"><img class="" src="../img/door-800.jpg" srcset="../img/door-800.jpg 800w, ../img/door-1600.jpg 1600w" sizes="(max-width:760px) 100vw, 30vw" width="800" height="1067" alt="Gift cards" loading="lazy" decoding="async"></picture><div><h3>Gift cards</h3><p>Give someone an evening at Downtown. Gift cards for any amount – buy one at the bar when we&#x27;re open.</p></div></article></div>
+  <div class="ng"><article class="news"><picture><source type="image/webp" srcset="../img/bloody-mary-800.webp 800w, ../img/bloody-mary-1600.webp 1600w" sizes="(max-width:760px) 100vw, 30vw"><img class="" src="../img/bloody-mary-800.jpg" srcset="../img/bloody-mary-800.jpg 800w, ../img/bloody-mary-1600.jpg 1600w" sizes="(max-width:760px) 100vw, 30vw" width="800" height="1067" alt="Sunday Funday" loading="lazy" decoding="async"></picture><div><h3>Sunday Funday</h3><p>Sundays 12–4 pm: Neapolitan pizza and a proper Bloody Mary. Grab a seat at the bar – or call for takeaway.</p></div></article><article class="news"><picture><source type="image/webp" srcset="../img/door-800.webp 800w, ../img/door-1600.webp 1600w" sizes="(max-width:760px) 100vw, 30vw"><img class="" src="../img/door-800.jpg" srcset="../img/door-800.jpg 800w, ../img/door-1600.jpg 1600w" sizes="(max-width:760px) 100vw, 30vw" width="800" height="1067" alt="Gift cards" loading="lazy" decoding="async"></picture><div><h3>Gift cards</h3><p>Give someone an evening at Downtown. Gift cards for any amount – buy one at the bar when we&#x27;re open.</p></div></article></div>
 </div></section>
 
 <main>
@@ -93,7 +93,7 @@
     <div><h3>Address</h3><p><a href="https://maps.google.com/maps?cid=3820961559822176446">Kungsgatan 22<br>374 35 Karlshamn</a></p></div>
     <div><h3>Takeaway</h3><p><a href="tel:+4645412090">Call 0454-120 90</a></p></div>
     <div><h3>Reservations</h3><p>We don't take bookings – just walk in, there's usually room.</p></div>
-    <div><h3>Delivery</h3><p>Order via Foodplanet.</p></div>
+    <div><h3>Delivery</h3><p>Order via Foodplanet during opening hours.</p></div>
     <div><h3>Outdoor seating</h3><p>Out front and in the back courtyard.</p></div>
     <div><h3>Opening hours</h3><p>Wednesday 17–22<br>Thursday 17–20<br>Friday 15–22<br>Saturday 12–22<br>Sunday 12–16<br>Closed Monday–Tuesday</p><p class="small">Holiday hours are shown on our <a href="https://maps.google.com/maps?cid=3820961559822176446">Google profile</a>.</p></div>
   </div>
@@ -134,6 +134,10 @@
     else if(h.indexOf('google.com/maps')>-1) track('vagbeskrivning',l);
     else if(h.indexOf('foodplanet')>-1) track('bestall_foodplanet',l);
   });
+  var H=[["Wednesday", "17:00", "22:00"], ["Thursday", "17:00", "20:00"], ["Friday", "15:00", "22:00"], ["Saturday", "12:00", "22:00"], ["Sunday", "12:00", "16:00"]];
+  try{var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Stockholm'})),d=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][now.getDay()],m=now.getHours()*60+now.getMinutes();
+  var open=H.some(function(h){if(h[0]!==d)return false;var o=h[1].split(':'),c=h[2].split(':');return m>=o[0]*60+ +o[1]&&m<c[0]*60+ +c[1]-15});
+  document.querySelectorAll('.fp-open').forEach(function(a){a.hidden=!open});document.querySelectorAll('.fp-closed').forEach(function(a){a.hidden=open});}catch(e){}
   var c=get();
   if(c==='yes') load(); else if(c!=='no') box.hidden=false;
   document.getElementById('ck-yes').onclick=function(){set('yes');box.hidden=true;load();};
