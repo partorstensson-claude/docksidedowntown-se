@@ -87,7 +87,7 @@
     "title": "Gift cards",
     "text": "Give someone an evening at Downtown. Gift cards for any amount – buy one at the bar when we're open."
    },
-   "img": "door"
+   "img": "presentkort"
   }
  ],
  "menu": [
@@ -101,10 +101,10 @@
     "title": "Red pizzas",
     "base": "Tomato sauce & Fior di Latte base"
    },
-   "img": "burrata",
+   "img": "margherita-ugn",
    "img_alt": {
-    "sv": "Burratapizza med krämig burrata, gremolata, lufttorkad skinka och rucola",
-    "en": "Burrata pizza with creamy burrata, gremolata, cured ham and rocket"
+    "sv": "Nygräddad Margherita med basilika framför den heta pizzaugnen",
+    "en": "Freshly baked Margherita with basil in front of the hot pizza oven"
    },
    "items": [
     {
@@ -257,8 +257,8 @@
     "en": "Dressing, lettuce, raw onion and cheddar. Crispy fries, aioli and onion rings. Single / double.",
     "img": "burgers",
     "img_alt": {
-     "sv": "Två Downtown-burgare med lökringar och pommes",
-     "en": "Two Downtown burgers with onion rings and fries"
+     "sv": "Dubbel Downtown-burgare med cheddar, pickles och klyftpotatis med aioli",
+     "en": "Double Downtown burger with cheddar, pickles and potato wedges with aioli"
     }
    }
   ]

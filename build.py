@@ -212,6 +212,8 @@ T["lt"] = dict(menu="Meniu", order="Užsakyti", find="Kaip rasti", drinks="Baras
    a_murphy="Murphy's Irish Stout alaus čiaupas", a_bm="Dvi Bloody Mary su salieru prie baro", a_barsign="Apšviesta BAR iškaba po lentyna su alumi",
    age="Asmenims iki 18 metų alkoholio nepardavinėjame ir galime paprašyti dokumento.")
 
+for _l, _v in {"sv": "Gin och tonic med grapefrukt och rosmarin i baren", "en": "Gin and tonic with grapefruit and rosemary at the bar", "de": "Gin Tonic mit Grapefruit und Rosmarin an der Bar", "da": "Gin og tonic med grapefrugt og rosmarin i baren", "pl": "Gin z tonikiem, grejpfrutem i rozmarynem przy barze", "lt": "Džinas su toniku, greipfrutu ir rozmarinu prie baro"}.items(): T[_l]["a_gt"] = _v
+
 def phone(lang):
     return e(D["phone_display"]) if lang == "sv" else "+46 454 120 90"
 
@@ -497,7 +499,7 @@ def drinks(key):
     lang = PAGES[key][0]; t = T[lang]; r = root(key); home = "home_" + lang
     secs = ""
     pics = {"draft": ("tap-murphys", t["a_murphy"]),
-            "cocktails": ("bloody-mary", t["a_bm"]),
+            "cocktails": ("gin-tonic", t["a_gt"]),
             "wine": ("bar-sign", t["a_barsign"])}
     for k in ("draft", "wine", "cocktails", "shots", "zero"):
         g = D["drinks"][k]
