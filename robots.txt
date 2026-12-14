@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://docksidedowntown.se/sitemap.xml
