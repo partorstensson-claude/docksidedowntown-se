@@ -144,3 +144,6 @@ footer{padding:22px max(5vw,16px) 22px;font-size:14px;color:var(--mut)}
 .lang ul{position:absolute;right:0;top:100%;margin:6px 0 0;padding:6px;list-style:none;background:#1b1410;border:1px solid #3a2c22;border-radius:12px;min-width:160px;box-shadow:0 10px 30px #0008;z-index:60}
 .lang li a{display:flex;min-height:44px;align-items:center;padding:0 12px;border-radius:8px;text-decoration:none}
 .lang li a:hover,.lang li a[aria-current]{background:#2c2019;color:var(--lamp)}
+
+.vibes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.vibes picture{display:block}.vibes picture:nth-child(1),.vibes picture:nth-child(6){grid-column:span 2}.vibes img{width:100%;height:clamp(180px,22vw,300px);object-fit:cover;border-radius:16px;display:block}
+@media(max-width:760px){.vibes{grid-template-columns:1fr 1fr}.vibes picture:nth-child(1),.vibes picture:nth-child(6){grid-column:1/-1}}

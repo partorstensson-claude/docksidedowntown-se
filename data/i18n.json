@@ -22,7 +22,6 @@
   "Kantdipp": "Dip für den Rand",
   "Fransk potatisgratäng eller pommes crispers. Rödvinssås eller pepparsås.": "Kartoffelgratin oder knusprige Pommes. Rotweinsoße oder Pfeffersoße.",
   "Grillad ryggbiff": "Gegrilltes Roastbeef-Steak",
-  "Grillad ryggbiff med rödvinssås och grillad tomat": "Gegrilltes Steak mit Rotweinsoße und gegrillter Tomate",
   "Entrecôte, Gruyère, jalapeño, stekt lök och vitlökssås": "Entrecôte, Gruyère, Jalapeño, Röstzwiebeln und Knoblauchsoße",
   "Pommes crispers, pitabröd, tomat, lök, ajvar och toum": "Knusprige Pommes, Pitabrot, Tomate, Zwiebel, Ajvar und Toum",
   "Dressing, sallad, rå lök och cheddar. Pommes crispers, aioli och lökringar. Enkel / dubbel.": "Dressing, Salat, rohe Zwiebel und Cheddar. Knusprige Pommes, Aioli und Zwiebelringe. Einfach / doppelt.",
@@ -74,7 +73,8 @@
   "Shots & sprit": "Shots & Spirituosen",
   "Shots 4 cl · sprit 20 kr/cl": "Shots 4 cl · Spirituosen 20 SEK/cl",
   "Nygräddad Margherita med basilika framför den heta pizzaugnen": "Frisch gebackene Margherita mit Basilikum vor dem heißen Pizzaofen",
-  "Dubbel Downtown-burgare med cheddar, pickles och klyftpotatis med aioli": "Doppelter Downtown-Burger mit Cheddar, Gurken und Kartoffelspalten mit Aioli"
+  "Dubbel Downtown-burgare med cheddar, pickles och klyftpotatis med aioli": "Doppelter Downtown-Burger mit Cheddar, Gurken und Kartoffelspalten mit Aioli",
+  "Grillad ryggbiff med potatisgratäng, sparris, rödlök och sås": "Gegrilltes Rumpsteak mit Kartoffelgratin, Spargel, roten Zwiebeln und Sauce"
  },
  "da": {
   "December 2026": "December 2026",
@@ -98,7 +98,6 @@
   "Kantdipp": "Dip til kanten",
   "Fransk potatisgratäng eller pommes crispers. Rödvinssås eller pepparsås.": "Kartoffelgratin eller sprøde pommes frites. Rødvinssauce eller pebersauce.",
   "Grillad ryggbiff": "Grillet tyksteg",
-  "Grillad ryggbiff med rödvinssås och grillad tomat": "Grillet bøf med rødvinssauce og grillet tomat",
   "Entrecôte, Gruyère, jalapeño, stekt lök och vitlökssås": "Entrecôte, Gruyère, jalapeño, stegte løg og hvidløgssauce",
   "Pommes crispers, pitabröd, tomat, lök, ajvar och toum": "Sprøde pommes frites, pitabrød, tomat, løg, ajvar og toum",
   "Dressing, sallad, rå lök och cheddar. Pommes crispers, aioli och lökringar. Enkel / dubbel.": "Dressing, salat, rå løg og cheddar. Sprøde pommes frites, aioli og løgringe. Enkelt / dobbelt.",
@@ -150,7 +149,8 @@
   "Shots & sprit": "Shots & spiritus",
   "Shots 4 cl · sprit 20 kr/cl": "Shots 4 cl · spiritus 20 SEK/cl",
   "Nygräddad Margherita med basilika framför den heta pizzaugnen": "Nybagt Margherita med basilikum foran den varme pizzaovn",
-  "Dubbel Downtown-burgare med cheddar, pickles och klyftpotatis med aioli": "Dobbelt Downtown-burger med cheddar, pickles og kartoffelbåde med aioli"
+  "Dubbel Downtown-burgare med cheddar, pickles och klyftpotatis med aioli": "Dobbelt Downtown-burger med cheddar, pickles og kartoffelbåde med aioli",
+  "Grillad ryggbiff med potatisgratäng, sparris, rödlök och sås": "Grillet tyksteg med kartoffelgratin, asparges, rødløg og sauce"
  },
  "pl": {
   "December 2026": "Grudzień 2026",
@@ -174,7 +174,6 @@
   "Kantdipp": "Dip do brzegów",
   "Fransk potatisgratäng eller pommes crispers. Rödvinssås eller pepparsås.": "Zapiekanka ziemniaczana lub chrupiące frytki. Sos z czerwonego wina lub sos pieprzowy.",
   "Grillad ryggbiff": "Grillowany stek z rostbefu",
-  "Grillad ryggbiff med rödvinssås och grillad tomat": "Grillowany stek z sosem z czerwonego wina i grillowanym pomidorem",
   "Entrecôte, Gruyère, jalapeño, stekt lök och vitlökssås": "Antrykot, Gruyère, jalapeño, smażona cebula i sos czosnkowy",
   "Pommes crispers, pitabröd, tomat, lök, ajvar och toum": "Chrupiące frytki, pita, pomidor, cebula, ajvar i toum",
   "Dressing, sallad, rå lök och cheddar. Pommes crispers, aioli och lökringar. Enkel / dubbel.": "Dressing, sałata, surowa cebula i cheddar. Chrupiące frytki, aioli i krążki cebulowe. Pojedynczy / podwójny.",
@@ -226,7 +225,8 @@
   "Shots & sprit": "Shoty i alkohole mocne",
   "Shots 4 cl · sprit 20 kr/cl": "Shoty 4 cl · alkohole mocne 20 SEK/cl",
   "Nygräddad Margherita med basilika framför den heta pizzaugnen": "Świeżo upieczona Margherita z bazylią przed gorącym piecem",
-  "Dubbel Downtown-burgare med cheddar, pickles och klyftpotatis med aioli": "Podwójny burger Downtown z cheddarem, piklami i ćwiartkami ziemniaków z aioli"
+  "Dubbel Downtown-burgare med cheddar, pickles och klyftpotatis med aioli": "Podwójny burger Downtown z cheddarem, piklami i ćwiartkami ziemniaków z aioli",
+  "Grillad ryggbiff med potatisgratäng, sparris, rödlök och sås": "Grillowany rostbef z zapiekanką ziemniaczaną, szparagami, czerwoną cebulą i sosem"
  },
  "lt": {
   "December 2026": "2026 m. gruodis",
@@ -250,7 +250,6 @@
   "Kantdipp": "Padažas kraštams",
   "Fransk potatisgratäng eller pommes crispers. Rödvinssås eller pepparsås.": "Bulvių apkepas arba traškios bulvytės. Raudonojo vyno arba pipirų padažas.",
   "Grillad ryggbiff": "Ant grotelių kepta jautienos nugarinė",
-  "Grillad ryggbiff med rödvinssås och grillad tomat": "Ant grotelių kepta jautiena su raudonojo vyno padažu ir keptu pomidoru",
   "Entrecôte, Gruyère, jalapeño, stekt lök och vitlökssås": "Antrekotas, Gruyère, jalapeño, kepti svogūnai ir česnakų padažas",
   "Pommes crispers, pitabröd, tomat, lök, ajvar och toum": "Traškios bulvytės, pita, pomidoras, svogūnas, ajvaras ir toum",
   "Dressing, sallad, rå lök och cheddar. Pommes crispers, aioli och lökringar. Enkel / dubbel.": "Padažas, salotos, žalias svogūnas ir čederis. Traškios bulvytės, aioli ir svogūnų žiedai. Viengubas / dvigubas.",
@@ -302,6 +301,7 @@
   "Shots & sprit": "Šotai ir stiprieji gėrimai",
   "Shots 4 cl · sprit 20 kr/cl": "Šotai 4 cl · stiprieji gėrimai 20 SEK/cl",
   "Nygräddad Margherita med basilika framför den heta pizzaugnen": "Ką tik iškepta Margherita su baziliku prie karštos picų krosnies",
-  "Dubbel Downtown-burgare med cheddar, pickles och klyftpotatis med aioli": "Dvigubas Downtown mėsainis su čederiu, marinuotais agurkais ir bulvių skiltelėmis su aioli"
+  "Dubbel Downtown-burgare med cheddar, pickles och klyftpotatis med aioli": "Dvigubas Downtown mėsainis su čederiu, marinuotais agurkais ir bulvių skiltelėmis su aioli",
+  "Grillad ryggbiff med potatisgratäng, sparris, rödlök och sås": "Kepta ant grotelių jautienos nugarinė su bulvių apkepu, šparagais, raudonaisiais svogūnais ir padažu"
  }
 }

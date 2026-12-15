@@ -214,6 +214,9 @@ T["lt"] = dict(menu="Meniu", order="Užsakyti", find="Kaip rasti", drinks="Baras
 
 for _l, _v in {"sv": "Gin och tonic med grapefrukt och rosmarin i baren", "en": "Gin and tonic with grapefruit and rosemary at the bar", "de": "Gin Tonic mit Grapefruit und Rosmarin an der Bar", "da": "Gin og tonic med grapefrugt og rosmarin i baren", "pl": "Gin z tonikiem, grejpfrutem i rozmarynem przy barze", "lt": "Džinas su toniku, greipfrutu ir rozmarinu prie baro"}.items(): T[_l]["a_gt"] = _v
 
+for _k, _d in {"vibe_h": {"sv": "Stämningen", "en": "The vibe", "de": "Die Stimmung", "da": "Stemningen", "pl": "Klimat", "lt": "Atmosfera"}, "vibe_lead": {"sv": "Stammisar, vänner och nya ansikten – vid baren, på uteserveringen och på bakgården.", "en": "Regulars, friends and new faces – at the bar, on the terrace and in the back yard.", "de": "Stammgäste, Freunde und neue Gesichter – an der Bar, auf der Terrasse und im Hinterhof.", "da": "Stamgæster, venner og nye ansigter – i baren, på udeserveringen og i baggården.", "pl": "Stali bywalcy, przyjaciele i nowe twarze – przy barze, w ogródku i na podwórzu.", "lt": "Nuolatiniai svečiai, draugai ir nauji veidai – prie baro, terasoje ir kieme."}, "a_full": {"sv": "Fullsatt bar en vanlig kväll på Dockside Downtown", "en": "A packed bar on an ordinary evening at Dockside Downtown", "de": "Volle Bar an einem gewöhnlichen Abend im Dockside Downtown", "da": "Fyldt bar en almindelig aften på Dockside Downtown", "pl": "Pełny bar w zwykły wieczór w Dockside Downtown", "lt": "Pilnas baras įprastą vakarą Dockside Downtown"}, "a_pint": {"sv": "En pint Murphy's Irish Stout på bardisken", "en": "A pint of Murphy's Irish Stout on the bar", "de": "Ein Pint Murphy's Irish Stout auf dem Tresen", "da": "En pint Murphy's Irish Stout på bardisken", "pl": "Pinta Murphy's Irish Stout na barze", "lt": "Murphy's Irish Stout pinta ant baro"}, "a_ute": {"sv": "Fullsatt uteservering på Kungsgatan en sommarkväll", "en": "A full terrace on Kungsgatan on a summer evening", "de": "Voller Außenbereich in der Kungsgatan an einem Sommerabend", "da": "Fyldt udeservering på Kungsgatan en sommeraften", "pl": "Pełny ogródek przy Kungsgatan w letni wieczór", "lt": "Pilna terasa Kungsgatan gatvėje vasaros vakarą"}, "a_bak": {"sv": "Bakgården med röda stolar under markis", "en": "The back yard with red chairs under an awning", "de": "Der Hinterhof mit roten Stühlen unter einer Markise", "da": "Baggården med røde stole under markise", "pl": "Podwórze z czerwonymi krzesłami pod markizą", "lt": "Kiemas su raudonomis kėdėmis po markize"}, "a_jul": {"sv": "Fasaden juldekorerad med granris och ljus", "en": "The front decorated for Christmas with greenery and lights", "de": "Die Fassade weihnachtlich geschmückt mit Tannengrün und Lichtern", "da": "Facaden julepyntet med gran og lys", "pl": "Fasada udekorowana na święta gałązkami i światełkami", "lt": "Kalėdiškai papuoštas fasadas su eglišakėmis ir lemputėmis"}, "a_friends": {"sv": "Glada gäster som skålar vid baren", "en": "Happy guests raising a glass at the bar", "de": "Fröhliche Gäste stoßen an der Bar an", "da": "Glade gæster skåler i baren", "pl": "Zadowoleni goście wznoszą toast przy barze", "lt": "Linksmi svečiai kelia taures prie baro"}, "a_fire": {"sv": "Lågor i den vedeldade pizzaugnen", "en": "Flames in the pizza oven", "de": "Flammen im Pizzaofen", "da": "Flammer i pizzaovnen", "pl": "Płomienie w piecu do pizzy", "lt": "Liepsnos picų krosnyje"}, "a_kvall": {"sv": "Kvällsstämning med gäster längs bardisken", "en": "Evening atmosphere with guests along the bar", "de": "Abendstimmung mit Gästen am Tresen", "da": "Aftenstemning med gæster langs bardisken", "pl": "Wieczorna atmosfera z gośćmi przy barze", "lt": "Vakaro nuotaika su svečiais prie baro"}}.items():
+    for _l, _v in _d.items(): T[_l][_k] = _v
+
 def phone(lang):
     return e(D["phone_display"]) if lang == "sv" else "+46 454 120 90"
 
@@ -287,7 +290,7 @@ def schema_restaurant(lang, key):
     data = {"@context": "https://schema.org", "@type": ["Restaurant", "BarOrPub"], "@id": SITE + "/#restaurang",
         "name": D["name"], "slogan": D["slogan"], "url": url(key), "telephone": D["phone_schema"],
         "description": t["desc_home"], "inLanguage": lang,
-        "image": [SITE + "/img/diavola-1600.jpg", SITE + "/img/bar-interior-1600.jpg", SITE + "/img/exterior-800.jpg"],
+        "image": [SITE + "/img/diavola-1600.jpg", SITE + "/img/bar-fullt-1600.jpg", SITE + "/img/exterior-800.jpg"],
         "logo": SITE + "/img/logo.png",
         "servesCuisine": t["cuisine"],
         "priceRange": "169–325 SEK", "currenciesAccepted": "SEK", "acceptsReservations": False,
@@ -444,7 +447,7 @@ def home(key):
 </header>
 
 <section class="band lounge" aria-label="{t['lounge']}"><div class="wrap strip">
-  {pic(r, 'bar-interior', t["a_bar"], sizes='(max-width:760px) 100vw, 50vw', cls='wide')}
+  {pic(r, 'bar-fullt', t["a_full"], sizes='(max-width:760px) 100vw, 50vw', cls='wide')}
   {pic(r, 'exterior', t["a_ext"], sizes='(max-width:760px) 50vw, 25vw')}
   {pic(r, 'door', t["a_door"], sizes='(max-width:760px) 50vw, 25vw')}
 </div></section>
@@ -482,6 +485,19 @@ def home(key):
 </div></section>
 </main>
 
+<section class="band vibe" id="stamning"><div class="wrap">
+  <h2>{t['vibe_h']}</h2>
+  <p class="sub">{t['vibe_lead']}</p>
+  <div class="vibes">
+    {pic(r, 'uteservering-kvall', t["a_ute"], sizes='(max-width:760px) 100vw, 50vw', cls='wide')}
+    {pic(r, 'vanner-baren', t["a_friends"], sizes='(max-width:760px) 50vw, 25vw')}
+    {pic(r, 'ugnseld', t["a_fire"], sizes='(max-width:760px) 50vw, 25vw')}
+    {pic(r, 'julfasad', t["a_jul"], sizes='(max-width:760px) 50vw, 25vw')}
+    {pic(r, 'bakgarden', t["a_bak"], sizes='(max-width:760px) 50vw, 25vw')}
+    {pic(r, 'baren-kvall', t["a_kvall"], sizes='(max-width:760px) 100vw, 50vw', cls='wide')}
+  </div>
+</div></section>
+
 <section class="band visit" id="besok"><div class="wrap">
   <h2>{t['visit_h']}</h2>
   <div class="vg">
@@ -498,7 +514,7 @@ def home(key):
 def drinks(key):
     lang = PAGES[key][0]; t = T[lang]; r = root(key); home = "home_" + lang
     secs = ""
-    pics = {"draft": ("tap-murphys", t["a_murphy"]),
+    pics = {"draft": ("murphys-pint", t["a_pint"]),
             "cocktails": ("gin-tonic", t["a_gt"]),
             "wine": ("bar-sign", t["a_barsign"])}
     for k in ("draft", "wine", "cocktails", "shots", "zero"):
