@@ -75,7 +75,10 @@
   "Chardonnay, Frankrike. Torrt, friskt och smakrikt med inslag av tropisk frukt.": "Chardonnay, Frankreich. Trocken, frisch und aromatisch mit Noten tropischer Früchte.",
   "Frankrike. Torr, mycket frisk och bärig med mineralton.": "Frankreich. Trocken, sehr frisch und beerig mit mineralischer Note.",
   "Tempranillo & garnacha, Rioja, Spanien. Finns alltid – på flaska.": "Tempranillo & Garnacha, Rioja, Spanien. Immer vorrätig – als Flasche.",
-  "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Italien. Kräftig und doch weich und seidig, mit dunklen Beeren, Pflaume und Schokolade."
+  "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Italien. Kräftig und doch weich und seidig, mit dunklen Beeren, Pflaume und Schokolade.",
+  "Amarone della Valpolicella Classico, Veneto, Italien. Gjort på torkade druvor – fylligt och mjukt med körsbär, russin och choklad.": "Amarone della Valpolicella Classico, Venetien, Italien. Aus getrockneten Trauben – vollmundig und weich mit Kirsche, Rosine und Schokolade.",
+  "Nebbiolo, Piemonte, Italien. Kraftfullt och elegant med körsbär, rosor och fasta tanniner.": "Nebbiolo, Piemont, Italien. Kraftvoll und elegant mit Kirsche, Rosen und festen Tanninen.",
+  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Venetien, Italien. Weich und vollmundig mit Kirsche, Pflaume und Gewürzen."
  },
  "da": {
   "December 2026": "December 2026",
@@ -152,7 +155,10 @@
   "Chardonnay, Frankrike. Torrt, friskt och smakrikt med inslag av tropisk frukt.": "Chardonnay, Frankrig. Tør, frisk og smagsfuld med noter af tropisk frugt.",
   "Frankrike. Torr, mycket frisk och bärig med mineralton.": "Frankrig. Tør, meget frisk og bæragtig med mineralsk tone.",
   "Tempranillo & garnacha, Rioja, Spanien. Finns alltid – på flaska.": "Tempranillo & garnacha, Rioja, Spanien. Altid på lager – på flaske.",
-  "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Italien. Robust, men blød og silkeagtig, med mørke bær, blommer og chokolade."
+  "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Italien. Robust, men blød og silkeagtig, med mørke bær, blommer og chokolade.",
+  "Amarone della Valpolicella Classico, Veneto, Italien. Gjort på torkade druvor – fylligt och mjukt med körsbär, russin och choklad.": "Amarone della Valpolicella Classico, Veneto, Italien. Lavet på tørrede druer – fyldig og blød med kirsebær, rosin og chokolade.",
+  "Nebbiolo, Piemonte, Italien. Kraftfullt och elegant med körsbär, rosor och fasta tanniner.": "Nebbiolo, Piemonte, Italien. Kraftfuld og elegant med kirsebær, roser og faste tanniner.",
+  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Blød og fyldig med kirsebær, blomme og krydderier."
  },
  "pl": {
   "December 2026": "Grudzień 2026",
@@ -229,7 +235,10 @@
   "Chardonnay, Frankrike. Torrt, friskt och smakrikt med inslag av tropisk frukt.": "Chardonnay, Francja. Wytrawne, świeże i aromatyczne, z nutą owoców tropikalnych.",
   "Frankrike. Torr, mycket frisk och bärig med mineralton.": "Francja. Wytrawne, bardzo świeże i owocowe, z mineralną nutą.",
   "Tempranillo & garnacha, Rioja, Spanien. Finns alltid – på flaska.": "Tempranillo i garnacha, Rioja, Hiszpania. Zawsze dostępne – w butelce.",
-  "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Włochy. Mocne, a zarazem miękkie i jedwabiste, z ciemnymi owocami, śliwką i czekoladą."
+  "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Włochy. Mocne, a zarazem miękkie i jedwabiste, z ciemnymi owocami, śliwką i czekoladą.",
+  "Amarone della Valpolicella Classico, Veneto, Italien. Gjort på torkade druvor – fylligt och mjukt med körsbär, russin och choklad.": "Amarone della Valpolicella Classico, Wenecja Euganejska, Włochy. Z suszonych winogron – pełne i łagodne, z wiśnią, rodzynkami i czekoladą.",
+  "Nebbiolo, Piemonte, Italien. Kraftfullt och elegant med körsbär, rosor och fasta tanniner.": "Nebbiolo, Piemont, Włochy. Mocne i eleganckie, z wiśnią, różą i wyraźnymi taninami.",
+  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Wenecja Euganejska, Włochy. Łagodne i pełne, z wiśnią, śliwką i przyprawami."
  },
  "lt": {
   "December 2026": "2026 m. gruodis",
@@ -306,6 +315,9 @@
   "Chardonnay, Frankrike. Torrt, friskt och smakrikt med inslag av tropisk frukt.": "Chardonnay, Prancūzija. Sausas, gaivus ir sodrus, su tropinių vaisių natomis.",
   "Frankrike. Torr, mycket frisk och bärig med mineralton.": "Prancūzija. Sausas, labai gaivus ir uogiškas, su mineraline gaida.",
   "Tempranillo & garnacha, Rioja, Spanien. Finns alltid – på flaska.": "Tempranillo ir garnacha, Rioja, Ispanija. Visada turime – buteliais.",
-  "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Italija. Tvirtas, bet minkštas ir šilkinis, su tamsiomis uogomis, slyvomis ir šokoladu."
+  "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Italija. Tvirtas, bet minkštas ir šilkinis, su tamsiomis uogomis, slyvomis ir šokoladu.",
+  "Amarone della Valpolicella Classico, Veneto, Italien. Gjort på torkade druvor – fylligt och mjukt med körsbär, russin och choklad.": "Amarone della Valpolicella Classico, Venetas, Italija. Iš džiovintų vynuogių – sodrus ir švelnus, su vyšniomis, razinomis ir šokoladu.",
+  "Nebbiolo, Piemonte, Italien. Kraftfullt och elegant med körsbär, rosor och fasta tanniner.": "Nebbiolo, Pjemontas, Italija. Stiprus ir elegantiškas, su vyšniomis, rožėmis ir tvirtais taninais.",
+  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Venetas, Italija. Švelnus ir sodrus, su vyšniomis, slyvomis ir prieskoniais."
  }
 }
