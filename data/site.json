@@ -116,8 +116,8 @@
     {
      "name": "Capricciosa",
      "price": "189",
-     "sv": "Skogschampinjoner, prosciutto",
-     "en": "Wild mushrooms, prosciutto"
+     "sv": "Skogschampinjoner, prosciutto cotto",
+     "en": "Wild mushrooms, prosciutto cotto"
     },
     {
      "name": "Diavola",
@@ -140,8 +140,8 @@
     {
      "name": "Burrata",
      "price": "229",
-     "sv": "Burrata, cocktailtomater, gremolata, lufttorkad skinka, rucola, Pecorino",
-     "en": "Burrata, cherry tomatoes, gremolata, cured ham, rocket, Pecorino"
+     "sv": "Burrata, cocktailtomater, gremolata, prosciutto crudo, rucola, Pecorino",
+     "en": "Burrata, cherry tomatoes, gremolata, prosciutto crudo, rocket, Pecorino"
     }
    ]
   },
@@ -343,8 +343,8 @@
       "en": "Montgravet red"
      },
      "price": "109 / 399",
-     "sv": "Husets röda. Smakrikt och fruktigt med mörka bär och lång eftersmak.",
-     "en": "House red. Full-flavoured and fruity with dark berries and a long finish."
+     "sv": "Cabernet Sauvignon & Merlot, Frankrike. Smakrikt och fruktigt med mörka bär och lång eftersmak.",
+     "en": "Cabernet Sauvignon & Merlot, France. Full-flavoured and fruity with dark berries and a long finish."
     },
     {
      "name": {
@@ -352,8 +352,8 @@
       "en": "Montgravet white"
      },
      "price": "109 / 399",
-     "sv": "Husets vita. Torrt, friskt och smakrikt med inslag av tropisk frukt.",
-     "en": "House white. Dry, fresh and flavourful with notes of tropical fruit."
+     "sv": "Chardonnay, Frankrike. Torrt, friskt och smakrikt med inslag av tropisk frukt.",
+     "en": "Chardonnay, France. Dry, fresh and flavourful with notes of tropical fruit."
     },
     {
      "name": {
@@ -361,14 +361,14 @@
       "en": "Montgravet rosé"
      },
      "price": "109 / 399",
-     "sv": "Husets rosé. Torr, mycket frisk och bärig med mineralton.",
-     "en": "House rosé. Dry, very fresh and berry-led with a mineral touch."
+     "sv": "Frankrike. Torr, mycket frisk och bärig med mineralton.",
+     "en": "France. Dry, very fresh and berry-led with a mineral touch."
     },
     {
      "name": "Baron de Ley",
      "price": "– / 499",
-     "sv": "Rioja från Baron de Ley. Finns alltid – på flaska.",
-     "en": "Rioja from Baron de Ley. Always in stock – by the bottle."
+     "sv": "Tempranillo & garnacha, Rioja, Spanien. Finns alltid – på flaska.",
+     "en": "Tempranillo & garnacha, Rioja, Spain. Always in stock – by the bottle."
     },
     {
      "name": "Prosecco",
