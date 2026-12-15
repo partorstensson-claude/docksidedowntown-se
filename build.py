@@ -325,7 +325,7 @@ def head(key, title, desc, og_img, schema):
 <link rel="canonical" href="{url(key)}">
 {''.join(f'<link rel="alternate" hreflang="{l}" href="{url(kind(key) + "_" + l)}">' + chr(10) for l in LANGS)}<link rel="alternate" hreflang="x-default" href="{url(kind(key) + '_sv')}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#1b1410">
+<meta name="theme-color" content="#13212b">
 <link rel="icon" href="{r}favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="{r}favicon-96.png" sizes="96x96">
 <link rel="apple-touch-icon" href="{r}apple-touch-icon.png">
@@ -339,7 +339,7 @@ def head(key, title, desc, og_img, schema):
 <meta property="og:image" content="{SITE}/img/{og_img}">
 <meta property="og:image:alt" content="{e(D['name'])} – {e(D['slogan'])}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="{r}assets/fonts/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{r}assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{r}assets/site.css">
 <script type="application/ld+json">{schema}</script>
 </head>
