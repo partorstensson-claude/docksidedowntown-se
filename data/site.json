@@ -116,8 +116,8 @@
     {
      "name": "Capricciosa",
      "price": "189",
-     "sv": "Skogschampinjoner, lufttorkad skinka",
-     "en": "Wild mushrooms, cured ham"
+     "sv": "Skogschampinjoner, prosciutto",
+     "en": "Wild mushrooms, prosciutto"
     },
     {
      "name": "Diavola",
@@ -170,15 +170,15 @@
     },
     {
      "name": "Bianco Funghi",
-     "price": "189",
-     "sv": "Skogschampinjoner, friterad grönkål, tryffelkräm, picklad rödlök. Med salami 219.",
-     "en": "Wild mushrooms, crispy kale, truffle cream, pickled red onion. With salami 219."
+     "price": "189 / 219",
+     "sv": "Skogschampinjoner, friterad grönkål, tryffelkräm, picklad rödlök. Utan / med salami.",
+     "en": "Wild mushrooms, crispy kale, truffle cream, pickled red onion. Without / with salami."
     },
     {
      "name": "Mortadella e Pistacchio",
      "price": "199",
-     "sv": "Mortadella, pistagenötter, crème, cocktailtomater, mozzarelline",
-     "en": "Mortadella, pistachios, crème, cherry tomatoes, mozzarelline"
+     "sv": "Mortadella, pistagecrème, cocktailtomater, mozzarelline",
+     "en": "Mortadella, pistachio cream, cherry tomatoes, mozzarelline"
     }
    ]
   },
@@ -373,8 +373,8 @@
     {
      "name": "Prosecco",
      "price": "129 / 399",
-     "sv": "Liten flaska 20 cl / hel flaska 75 cl.",
-     "en": "Small bottle 20 cl / full bottle 75 cl."
+     "sv": "Glera. Liten flaska 20 cl / hel flaska 75 cl.",
+     "en": "Glera. Small bottle 20 cl / full bottle 75 cl."
     }
    ]
   },
