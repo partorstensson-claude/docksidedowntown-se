@@ -78,7 +78,18 @@
   "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Italien. Kräftig und doch weich und seidig, mit dunklen Beeren, Pflaume und Schokolade.",
   "Amarone della Valpolicella Classico, Veneto, Italien. Gjort på torkade druvor – fylligt och mjukt med körsbär, russin och choklad.": "Amarone della Valpolicella Classico, Venetien, Italien. Aus getrockneten Trauben – vollmundig und weich mit Kirsche, Rosine und Schokolade.",
   "Nebbiolo, Piemonte, Italien. Kraftfullt och elegant med körsbär, rosor och fasta tanniner.": "Nebbiolo, Piemont, Italien. Kraftvoll und elegant mit Kirsche, Rosen und festen Tanninen.",
-  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Venetien, Italien. Weich und vollmundig mit Kirsche, Pflaume und Gewürzen."
+  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Venetien, Italien. Weich und vollmundig mit Kirsche, Pflaume und Gewürzen.",
+  "Förrätter & tilltugg": "Vorspeisen & Snacks",
+  "Vitlöksbröd": "Knoblauchbrot",
+  "Vårt eget, gratinerat med ost": "Hausgemacht, mit Käse überbacken",
+  "Liten charkbricka": "Kleine Wurstplatte",
+  "Lagom tilltugg till drycken, för en person": "Ein Happen zum Getränk, für eine Person",
+  "Musslor eller sardiner": "Muscheln oder Sardinen",
+  "Ria de Arosa musslor i escabeche eller Ramón Peña sardiner med padrónpeppar": "Ria de Arosa Muscheln in Escabeche oder Ramón Peña Sardinen mit Padrón-Paprika",
+  "Spanska mandlar": "Spanische Mandeln",
+  "Valencia eller Marcona": "Valencia oder Marcona",
+  "Snacksoliver": "Snack-Oliven",
+  "Chips eller nötter": "Chips oder Nüsse"
  },
  "da": {
   "December 2026": "December 2026",
@@ -158,7 +169,18 @@
   "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Italien. Robust, men blød og silkeagtig, med mørke bær, blommer og chokolade.",
   "Amarone della Valpolicella Classico, Veneto, Italien. Gjort på torkade druvor – fylligt och mjukt med körsbär, russin och choklad.": "Amarone della Valpolicella Classico, Veneto, Italien. Lavet på tørrede druer – fyldig og blød med kirsebær, rosin og chokolade.",
   "Nebbiolo, Piemonte, Italien. Kraftfullt och elegant med körsbär, rosor och fasta tanniner.": "Nebbiolo, Piemonte, Italien. Kraftfuld og elegant med kirsebær, roser og faste tanniner.",
-  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Blød og fyldig med kirsebær, blomme og krydderier."
+  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Blød og fyldig med kirsebær, blomme og krydderier.",
+  "Förrätter & tilltugg": "Forretter & snacks",
+  "Vitlöksbröd": "Hvidløgsbrød",
+  "Vårt eget, gratinerat med ost": "Vores eget, gratineret med ost",
+  "Liten charkbricka": "Lille charcuteribræt",
+  "Lagom tilltugg till drycken, för en person": "Lidt at spise til drinken, til én person",
+  "Musslor eller sardiner": "Muslinger eller sardiner",
+  "Ria de Arosa musslor i escabeche eller Ramón Peña sardiner med padrónpeppar": "Ria de Arosa muslinger i escabeche eller Ramón Peña sardiner med padrónpeber",
+  "Spanska mandlar": "Spanske mandler",
+  "Valencia eller Marcona": "Valencia eller Marcona",
+  "Snacksoliver": "Snackoliven",
+  "Chips eller nötter": "Chips eller nødder"
  },
  "pl": {
   "December 2026": "Grudzień 2026",
@@ -238,7 +260,18 @@
   "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Włochy. Mocne, a zarazem miękkie i jedwabiste, z ciemnymi owocami, śliwką i czekoladą.",
   "Amarone della Valpolicella Classico, Veneto, Italien. Gjort på torkade druvor – fylligt och mjukt med körsbär, russin och choklad.": "Amarone della Valpolicella Classico, Wenecja Euganejska, Włochy. Z suszonych winogron – pełne i łagodne, z wiśnią, rodzynkami i czekoladą.",
   "Nebbiolo, Piemonte, Italien. Kraftfullt och elegant med körsbär, rosor och fasta tanniner.": "Nebbiolo, Piemont, Włochy. Mocne i eleganckie, z wiśnią, różą i wyraźnymi taninami.",
-  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Wenecja Euganejska, Włochy. Łagodne i pełne, z wiśnią, śliwką i przyprawami."
+  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Wenecja Euganejska, Włochy. Łagodne i pełne, z wiśnią, śliwką i przyprawami.",
+  "Förrätter & tilltugg": "Przystawki i przekąski",
+  "Vitlöksbröd": "Chleb czosnkowy",
+  "Vårt eget, gratinerat med ost": "Nasz własny, zapiekany z serem",
+  "Liten charkbricka": "Mała deska wędlin",
+  "Lagom tilltugg till drycken, för en person": "Przekąska do drinka, dla jednej osoby",
+  "Musslor eller sardiner": "Małże lub sardynki",
+  "Ria de Arosa musslor i escabeche eller Ramón Peña sardiner med padrónpeppar": "Małże Ria de Arosa w escabeche lub sardynki Ramón Peña z papryczkami padrón",
+  "Spanska mandlar": "Hiszpańskie migdały",
+  "Valencia eller Marcona": "Valencia lub Marcona",
+  "Snacksoliver": "Oliwki",
+  "Chips eller nötter": "Chipsy lub orzechy"
  },
  "lt": {
   "December 2026": "2026 m. gruodis",
@@ -318,6 +351,17 @@
   "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.": "Primitivo, Italija. Tvirtas, bet minkštas ir šilkinis, su tamsiomis uogomis, slyvomis ir šokoladu.",
   "Amarone della Valpolicella Classico, Veneto, Italien. Gjort på torkade druvor – fylligt och mjukt med körsbär, russin och choklad.": "Amarone della Valpolicella Classico, Venetas, Italija. Iš džiovintų vynuogių – sodrus ir švelnus, su vyšniomis, razinomis ir šokoladu.",
   "Nebbiolo, Piemonte, Italien. Kraftfullt och elegant med körsbär, rosor och fasta tanniner.": "Nebbiolo, Pjemontas, Italija. Stiprus ir elegantiškas, su vyšniomis, rožėmis ir tvirtais taninais.",
-  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Venetas, Italija. Švelnus ir sodrus, su vyšniomis, slyvomis ir prieskoniais."
+  "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.": "Valpolicella Ripasso Classico Superiore, Venetas, Italija. Švelnus ir sodrus, su vyšniomis, slyvomis ir prieskoniais.",
+  "Förrätter & tilltugg": "Užkandžiai",
+  "Vitlöksbröd": "Česnakinė duona",
+  "Vårt eget, gratinerat med ost": "Mūsų pačių, apkepta su sūriu",
+  "Liten charkbricka": "Maža vytintų mėsų lėkštė",
+  "Lagom tilltugg till drycken, för en person": "Užkandis prie gėrimo, vienam asmeniui",
+  "Musslor eller sardiner": "Midijos arba sardinės",
+  "Ria de Arosa musslor i escabeche eller Ramón Peña sardiner med padrónpeppar": "Ria de Arosa midijos escabeche marinate arba Ramón Peña sardinės su padrón paprikomis",
+  "Spanska mandlar": "Ispaniški migdolai",
+  "Valencia eller Marcona": "Valencia arba Marcona",
+  "Snacksoliver": "Alyvuogės",
+  "Chips eller nötter": "Traškučiai arba riešutai"
  }
 }

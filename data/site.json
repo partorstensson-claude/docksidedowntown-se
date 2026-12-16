@@ -212,6 +212,73 @@
      "en": ""
     }
    ]
+  },
+  {
+   "id": "tilltugg",
+   "sv": {
+    "title": "Förrätter & tilltugg",
+    "base": ""
+   },
+   "en": {
+    "title": "Starters & snacks",
+    "base": ""
+   },
+   "items": [
+    {
+     "name": {
+      "sv": "Vitlöksbröd",
+      "en": "Garlic bread"
+     },
+     "price": "99",
+     "sv": "Vårt eget, gratinerat med ost",
+     "en": "Our own, baked with cheese"
+    },
+    {
+     "name": {
+      "sv": "Liten charkbricka",
+      "en": "Small charcuterie board"
+     },
+     "price": "99",
+     "sv": "Lagom tilltugg till drycken, för en person",
+     "en": "A bite to go with your drink, for one"
+    },
+    {
+     "name": {
+      "sv": "Musslor eller sardiner",
+      "en": "Mussels or sardines"
+     },
+     "price": "125",
+     "sv": "Ria de Arosa musslor i escabeche eller Ramón Peña sardiner med padrónpeppar",
+     "en": "Ria de Arosa mussels in escabeche or Ramón Peña sardines with padrón peppers"
+    },
+    {
+     "name": {
+      "sv": "Spanska mandlar",
+      "en": "Spanish almonds"
+     },
+     "price": "89",
+     "sv": "Valencia eller Marcona",
+     "en": "Valencia or Marcona"
+    },
+    {
+     "name": {
+      "sv": "Snacksoliver",
+      "en": "Snack olives"
+     },
+     "price": "65",
+     "sv": "",
+     "en": ""
+    },
+    {
+     "name": {
+      "sv": "Chips eller nötter",
+      "en": "Crisps or nuts"
+     },
+     "price": "39",
+     "sv": "",
+     "en": ""
+    }
+   ]
   }
  ],
  "grill": {
