@@ -295,22 +295,11 @@
      "en": "Italian lager. The natural match for pizza."
     },
     {
-     "name": "Bron IPA",
-     "price": "89",
-     "sizes": {
-      "sv": "33 cl 79 · 50 cl 99",
-      "en": "33 cl 79 · 50 cl 99"
-     },
-     "sv": "IPA från Åbro med tydlig beska och fruktig humle. Sista fatet – snart byter vi till FAT21 på den här kranen.",
-     "en": "IPA from Åbro with clear bitterness and fruity hops. Last keg – FAT21 is coming to this tap soon."
-    },
-    {
      "name": "FAT21",
-     "price": "",
-     "hidden": true,
+     "price": "65",
      "sizes": {
-      "sv": "",
-      "en": ""
+      "sv": "30 cl 55 · 50 cl 75",
+      "en": "30 cl 55 · 50 cl 75"
      },
      "sv": "Ljus lager från Åbro, 5 %.",
      "en": "Pale lager from Åbro, 5%."
