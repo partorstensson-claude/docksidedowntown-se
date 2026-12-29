@@ -154,3 +154,21 @@ h1,h2,h3,.brand,.items .n,.gc h3{font-weight:400;letter-spacing:0;text-transform
 .btn:not(.o){background:var(--red);color:#fff}.btn:not(.o) small{color:#fff}
 .dock a.hot{background:var(--red);color:#fff}
 #ck-yes{background:var(--red);color:#fff}
+
+/* Flaskor */
+.sect.wide>div{max-width:none}
+.bottles{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:18px}
+.bottles li{background:radial-gradient(ellipse 75% 45% at 50% 32%,#3a5a72,#13212b 100%);color:#eef4f8;border-radius:18px;padding:22px 16px 18px}
+.bottles img{display:block;height:270px;width:auto;max-width:100%;object-fit:contain;margin:0 auto 18px}
+.bottles .row{gap:2px 10px;flex-wrap:wrap}
+.bottles .n{font-family:"DM Serif Display",Georgia,serif;font-size:21px;line-height:1.15}
+.bottles .p{color:var(--lamp)}.bottles .d{margin:6px 0 0;font-size:15px;line-height:1.45;color:#b3c4cf}
+@media(max-width:480px){.bottles{grid-template-columns:1fr 1fr;gap:10px}.bottles li{padding:16px 12px 14px}.bottles img{height:190px}.bottles .n{font-size:18px}}
+.jump{display:flex;gap:10px;overflow-x:auto;padding-bottom:18px}
+.jump a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;font-weight:600;text-decoration:none}
+
+/* Växlande bilder */
+.slides{display:grid}.slides picture{grid-area:1/1}
+.slides picture:not(:first-of-type){display:none}.slides.js picture{display:block;opacity:0;transition:opacity .9s}.slides.js picture.on{opacity:1}
+.slides button{display:none;grid-area:1/1;place-self:end;margin:12px;width:44px;height:44px;border:0;border-radius:50%;background:#13212bcc;color:#eef4f8;font-size:13px;cursor:pointer;z-index:1}
+.slides.js button{display:block}

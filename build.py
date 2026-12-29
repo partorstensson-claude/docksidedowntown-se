@@ -302,10 +302,42 @@ def schema_restaurant(lang, key):
         "hasMenu": {"@type": "Menu", "name": t["menu_h"], "url": url(key) + "#meny", "hasMenuSection": sections}}
     return json.dumps(data, ensure_ascii=False)
 
+def webp_size(path):
+    """Bredd/höjd ur en webp med genomskinlighet (VP8X)."""
+    d = open(path, "rb").read(30)
+    return int.from_bytes(d[24:27], "little") + 1, int.from_bytes(d[27:30], "little") + 1
+
+def bottles_html(items, lang, r):
+    """Kort med flaskbild (img/flaskor/<img>.webp)."""
+    out = []
+    for it in items:
+        w, h = webp_size(f"img/flaskor/{it['img']}.webp"); n = e(nm(it["name"], lang))
+        out.append(f'<li><img src="{r}img/flaskor/{it["img"]}.webp" width="{w}" height="{h}" alt="{n}" loading="lazy" decoding="async">'
+                   f'<div class="row"><span class="n">{n}</span><span class="p">{e(it["price"])}</span></div><p class="d">{e(it.get(lang, ""))}</p></li>')
+    return '<ul class="bottles">' + "".join(out) + "</ul>"
+
+PAUSE = {"sv": "Pausa bildspelet", "en": "Pause slideshow", "de": "Bildwechsel anhalten", "da": "Sæt billederne på pause", "pl": "Zatrzymaj pokaz", "lt": "Sustabdyti skaidres"}
+def slides(r, names, lang):
+    """Växlande bilder. Lägg till fler bildnamn i PICS så rullar de med."""
+    if len(names) == 1: return f'<figure class="photo">{pic(r, *names[0])}</figure>'
+    return f'<figure class="photo slides">{"".join(pic(r, n, a) for n, a in names)}<button type="button" aria-label="{PAUSE[lang]}" aria-pressed="false">❚❚</button></figure>'
+
+SLIDES_JS = """<script>
+document.querySelectorAll('.slides').forEach(function(f){
+  var p=f.querySelectorAll('picture'),b=f.querySelector('button'),i=0,stop=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function show(n){p[i].classList.remove('on');i=n%p.length;p[i].classList.add('on');}
+  function mark(){b.setAttribute('aria-pressed',stop);b.textContent=stop?'\\u25B6':'\\u275A\\u275A';}
+  p[0].classList.add('on');f.classList.add('js');mark();
+  setInterval(function(){if(!stop&&!document.hidden)show(i+1);},4500);
+  b.onclick=function(){stop=!stop;mark();if(!stop)show(i+1);};
+});
+</script>
+"""
+
 def schema_drinks(lang, key):
     t = T[lang]
     secs = []
-    for k in ("draft", "wine", "cocktails", "shots", "zero"):
+    for k in ("draft", "wine", "bourbon", "calvados", "cocktails", "shots", "zero"):
         g = D["drinks"][k]
         secs.append({"@type": "MenuSection", "name": g[lang]["title"], "hasMenuItem": [
             {"@type": "MenuItem", "name": nm(i["name"], lang), **({"description": i[lang]} if i.get(lang) else {})} for i in g["items"] if not i.get("draft_item") and not i.get("hidden")]})
@@ -514,14 +546,18 @@ def home(key):
 def drinks(key):
     lang = PAGES[key][0]; t = T[lang]; r = root(key); home = "home_" + lang
     secs = ""
-    pics = {"draft": ("murphys-pint", t["a_pint"]),
-            "cocktails": ("gin-tonic", t["a_gt"]),
-            "wine": ("bar-sign", t["a_barsign"])}
-    for k in ("draft", "wine", "cocktails", "shots", "zero"):
+    pics = {"draft": [("murphys-pint", t["a_pint"]), ("tap-bryggmastarens", "Bryggmästarens Premium Gold")],
+            "cocktails": [("drinks", t["drinks_h"]), ("bloody-mary", "Bloody Mary")]}
+    for k in ("draft", "wine", "bourbon", "calvados", "cocktails", "shots", "zero"):
         g = D["drinks"][k]
         note = f'<p class="base">{e(g[lang]["note"])}</p>' if g[lang]["note"] else ""
-        photo = f'<figure class="photo">{pic(r, pics[k][0], pics[k][1])}</figure>' if k in pics else ""
-        secs += f'<div class="sect{"" if photo else " solo"}" id="{k}"><div><h3>{e(g[lang]["title"])}</h3>{note}{items_html(g["items"], lang, show_suggest=PREVIEW)}</div>{photo}</div>'
+        cards = [i for i in g["items"] if i.get("img") and not i.get("hidden")]
+        rest = [i for i in g["items"] if not i.get("img")]
+        photo = slides(r, pics[k], lang) if k in pics else ""
+        cls = "" if photo else " solo wide" if cards else " solo"
+        body = (bottles_html(cards, lang, r) if cards else "") + (items_html(rest, lang, show_suggest=PREVIEW) if rest else "")
+        secs += f'<div class="sect{cls}" id="{k}"><div><h3>{e(g[lang]["title"])}</h3>{note}{body}</div>{photo}</div>'
+    jump = '<nav class="jump">' + "".join(f'<a href="#{k}">{e(D["drinks"][k][lang]["title"])}</a>' for k in ("draft", "wine", "bourbon", "calvados", "cocktails", "shots", "zero")) + "</nav>"
     return head(key, t["title_drinks"], t["desc_drinks"], "neon-1600.jpg", schema_drinks(lang, key)) + topnav(key) + f"""
 <header class="band phead"><div class="wrap">
   <p class="kicker">{e(D['name'])} · {e(D['street'])}</p>
@@ -531,12 +567,13 @@ def drinks(key):
 <main>
 <section class="band menu"><div class="wrap">
   <p class="sub">{e(D['drinks_updated'][lang])}</p>
+  {jump}
   {secs}
   <p class="allergy">{t["age"]}</p>
   <p><a class="btn" href="{href(key, home)}">{t['back']}</a></p>
 </div></section>
 </main>
-""" + bottomnav(key) + footer(key)
+""" + bottomnav(key) + footer(key).replace("</body>", SLIDES_JS + "</body>")
 
 def sitemap():
     out = ['<?xml version="1.0" encoding="UTF-8"?>',

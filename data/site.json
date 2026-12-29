@@ -373,7 +373,7 @@
     },
     {
      "name": "Murphy's Irish Stout",
-     "price": "99",
+     "price": "109",
      "sizes": {
       "sv": "50 cl",
       "en": "50 cl"
@@ -400,7 +400,8 @@
      },
      "price": "109 / 399",
      "sv": "Cabernet Sauvignon & Merlot, Frankrike. Smakrikt och fruktigt med mörka bär och lång eftersmak.",
-     "en": "Cabernet Sauvignon & Merlot, France. Full-flavoured and fruity with dark berries and a long finish."
+     "en": "Cabernet Sauvignon & Merlot, France. Full-flavoured and fruity with dark berries and a long finish.",
+     "img": "montgravet-rott"
     },
     {
      "name": {
@@ -409,7 +410,8 @@
      },
      "price": "109 / 399",
      "sv": "Chardonnay, Frankrike. Torrt, friskt och smakrikt med inslag av tropisk frukt.",
-     "en": "Chardonnay, France. Dry, fresh and flavourful with notes of tropical fruit."
+     "en": "Chardonnay, France. Dry, fresh and flavourful with notes of tropical fruit.",
+     "img": "montgravet-vitt"
     },
     {
      "name": {
@@ -424,37 +426,158 @@
      "name": "Mio Passo",
      "price": "129 / 499",
      "sv": "Primitivo, Italien. Robust men mjuk och silkeslen, med mörka bär, plommon och choklad.",
-     "en": "Primitivo, Italy. Robust yet soft and silky, with dark berries, plum and chocolate."
+     "en": "Primitivo, Italy. Robust yet soft and silky, with dark berries, plum and chocolate.",
+     "img": "mio-passo"
     },
     {
      "name": "Baron de Ley",
      "price": "– / 499",
      "sv": "Tempranillo & garnacha, Rioja, Spanien. Finns alltid – på flaska.",
-     "en": "Tempranillo & garnacha, Rioja, Spain. Always in stock – by the bottle."
+     "en": "Tempranillo & garnacha, Rioja, Spain. Always in stock – by the bottle.",
+     "img": "baron-de-ley"
     },
     {
      "name": "Amarone Tommasi 2022",
      "price": "– / 899",
      "sv": "Amarone della Valpolicella Classico, Veneto, Italien. Gjort på torkade druvor – fylligt och mjukt med körsbär, russin och choklad.",
-     "en": "Amarone della Valpolicella Classico, Veneto, Italy. Made from dried grapes – full-bodied and smooth with cherry, raisin and chocolate."
+     "en": "Amarone della Valpolicella Classico, Veneto, Italy. Made from dried grapes – full-bodied and smooth with cherry, raisin and chocolate.",
+     "img": "amarone-tommasi"
     },
     {
      "name": "Barolo Patrizi 2022",
      "price": "– / 899",
      "sv": "Nebbiolo, Piemonte, Italien. Kraftfullt och elegant med körsbär, rosor och fasta tanniner.",
-     "en": "Nebbiolo, Piedmont, Italy. Powerful and elegant with cherry, roses and firm tannins."
+     "en": "Nebbiolo, Piedmont, Italy. Powerful and elegant with cherry, roses and firm tannins.",
+     "img": "barolo-patrizi"
     },
     {
      "name": "Ripasso Corte Grande 2023",
      "price": "– / 799",
      "sv": "Valpolicella Ripasso Classico Superiore, Veneto, Italien. Mjukt och fylligt med körsbär, plommon och kryddor.",
-     "en": "Valpolicella Ripasso Classico Superiore, Veneto, Italy. Smooth and rich with cherry, plum and spice."
+     "en": "Valpolicella Ripasso Classico Superiore, Veneto, Italy. Smooth and rich with cherry, plum and spice.",
+     "img": "ripasso-corte-grande"
     },
     {
      "name": "Prosecco",
-     "price": "129 / 399",
+     "price": "139 / 399",
      "sv": "Glera. Liten flaska 20 cl / hel flaska 75 cl.",
-     "en": "Glera. Small bottle 20 cl / full bottle 75 cl."
+     "en": "Glera. Small bottle 20 cl / full bottle 75 cl.",
+     "img": "prosecco"
+    }
+   ]
+  },
+  "bourbon": {
+   "sv": {
+    "title": "Bourbon & amerikansk whiskey",
+    "note": "Pris per cl"
+   },
+   "en": {
+    "title": "Bourbon & American whiskey",
+    "note": "Price per cl"
+   },
+   "items": [
+    {
+     "name": "Yellow Rose Outlaw",
+     "price": "48",
+     "img": "yellow-rose",
+     "sv": "Houston, Texas. 100 % majs, gjord i pannor. Kola, vanilj och ek.",
+     "en": "Houston, Texas. 100% corn, pot distilled. Caramel, vanilla and oak."
+    },
+    {
+     "name": "Widow Jane Decadence",
+     "price": "79",
+     "img": "widow-jane",
+     "sv": "Bourbon som lagrats klart på fat från lönnsirap. Lönn, vanilj och rostat trä.",
+     "en": "Bourbon finished in maple syrup barrels. Maple, vanilla and toasted wood."
+    },
+    {
+     "name": "Holladay Soft Red Wheat",
+     "price": "57",
+     "img": "holladay",
+     "sv": "Missouri. Vete i stället för råg. Honung och kola.",
+     "en": "Missouri. Wheat instead of rye. Honey and caramel."
+    },
+    {
+     "name": "Heaven's Door Double Barrel",
+     "price": "55",
+     "img": "heavens-door",
+     "sv": "Amerikansk whiskey lagrad i två omgångar. Ek, kola och kryddor.",
+     "en": "American whiskey aged in two stages. Oak, caramel and spice."
+    },
+    {
+     "name": "Old Fitzgerald 7",
+     "price": "49",
+     "img": "old-fitzgerald",
+     "sv": "Kentucky. Bottled-in-Bond, 7 år. Bourbon med vete. Honung, kola och ek.",
+     "en": "Kentucky. Bottled-in-Bond, 7 years. Wheated bourbon. Honey, caramel and oak."
+    },
+    {
+     "name": "Rowan's Creek",
+     "price": "49",
+     "img": "rowans-creek",
+     "sv": "Willett i Bardstown, Kentucky. Gjord i små omgångar. Ek, vanilj och torkad frukt.",
+     "en": "Willett in Bardstown, Kentucky. Made in small batches. Oak, vanilla and dried fruit."
+    },
+    {
+     "name": "Penelope Four Grain",
+     "price": "49",
+     "img": "penelope",
+     "sv": "Majs, råg, vete och mältat korn. Vanilj, kola och kryddor.",
+     "en": "Corn, rye, wheat and malted barley. Vanilla, caramel and spice."
+    },
+    {
+     "name": "Rabbit Hole Starlino",
+     "price": "39",
+     "img": "starlino",
+     "sv": "Kentucky. Rågwhiskey som lagrats klart på vermouthfat. Örter och torkad frukt.",
+     "en": "Kentucky. Rye whiskey finished in vermouth casks. Herbs and dried fruit."
+    },
+    {
+     "name": "Elijah Craig Small Batch",
+     "price": "32",
+     "img": "elijah-craig",
+     "sv": "Kentucky. Vanilj, muskot och lätt rök från faten.",
+     "en": "Kentucky. Vanilla, nutmeg and light smoke from the barrels."
+    },
+    {
+     "name": "Yellowstone Family Recipe",
+     "price": "28",
+     "img": "yellowstone",
+     "sv": "Kentucky. Lagrad i 6 år. Kola, ek och kryddor.",
+     "en": "Kentucky. Aged 6 years. Caramel, oak and spice."
+    }
+   ]
+  },
+  "calvados": {
+   "sv": {
+    "title": "Calvados",
+    "note": "Pris per cl"
+   },
+   "en": {
+    "title": "Calvados",
+    "note": "Price per cl"
+   },
+   "items": [
+    {
+     "name": "Boulard Grand Solage",
+     "price": "38",
+     "img": "boulard-grand-solage",
+     "sv": "Pays d'Auge, Normandie. Äpple, vanilj och lite krydda.",
+     "en": "Pays d'Auge, Normandy. Apple, vanilla and a little spice."
+    },
+    {
+     "name": "Château du Breuil 20",
+     "price": "59",
+     "img": "chateau-du-breuil",
+     "sv": "Réserve des Seigneurs, 20 år. Bakat äpple, nötter och torkad frukt.",
+     "en": "Réserve des Seigneurs, 20 years. Baked apple, nuts and dried fruit."
+    },
+    {
+     "name": "Boulard Auguste XO",
+     "price": "109",
+     "img": "boulard-auguste",
+     "sv": "Pays d'Auge, Normandie. Bakat äpple, kanel och ek.",
+     "en": "Pays d'Auge, Normandy. Baked apple, cinnamon and oak."
     }
    ]
   },
