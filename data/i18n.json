@@ -105,7 +105,14 @@
   "Pays d'Auge, Normandie. Bakat äpple, kanel och ek.": "Pays d'Auge, Normandie. Bratapfel, Zimt und Eiche.",
   "Bourbon & amerikansk whiskey": "Bourbon & amerikanischer Whiskey",
   "Pris per cl": "Preis pro cl",
-  "Calvados": "Calvados"
+  "Calvados": "Calvados",
+  "Skogschampinjoner, prosciutto crudo": "Waldpilze, Prosciutto crudo",
+  "Chèvre, päron, valnötter, honung, fikon, rucola": "Ziegenkäse, Birne, Walnüsse, Honig, Feigen, Rucola",
+  "Skogschampinjoner, friterad grönkål, tryffelkräm, syltlök. Utan / med salami.": "Waldpilze, frittierter Grünkohl, Trüffelcreme, Perlzwiebeln. Ohne / mit Salami.",
+  "Rökt skinka": "Räucherschinken",
+  "Bresaola, palsternackskräm, kapris, rostade hasselnötter, rucola, Grana Padano, citron": "Bresaola, Pastinakencreme, Kapern, geröstete Haselnüsse, Rucola, Grana Padano, Zitrone",
+  "Januari 2027": "Januar 2027",
+  "80-talets inbakade klassiker, fast öppen. Gräddost, rökt skinka, jalapeño, grön chili, vitlök": "Der gefaltete Klassiker der 80er, hier offen. Rahmkäse, Räucherschinken, Jalapeño, grüne Chili, Knoblauch"
  },
  "da": {
   "December 2026": "December 2026",
@@ -212,7 +219,14 @@
   "Pays d'Auge, Normandie. Bakat äpple, kanel och ek.": "Pays d'Auge, Normandiet. Bagt æble, kanel og eg.",
   "Bourbon & amerikansk whiskey": "Bourbon & amerikansk whiskey",
   "Pris per cl": "Pris pr. cl",
-  "Calvados": "Calvados"
+  "Calvados": "Calvados",
+  "Skogschampinjoner, prosciutto crudo": "Skovchampignon, prosciutto crudo",
+  "Chèvre, päron, valnötter, honung, fikon, rucola": "Gedeost, pære, valnødder, honning, figner, rucola",
+  "Skogschampinjoner, friterad grönkål, tryffelkräm, syltlök. Utan / med salami.": "Skovchampignon, friturestegt grønkål, trøffelcreme, syltede perleløg. Uden / med salami.",
+  "Rökt skinka": "Røget skinke",
+  "Bresaola, palsternackskräm, kapris, rostade hasselnötter, rucola, Grana Padano, citron": "Bresaola, pastinakcreme, kapers, ristede hasselnødder, rucola, Grana Padano, citron",
+  "Januari 2027": "Januar 2027",
+  "80-talets inbakade klassiker, fast öppen. Gräddost, rökt skinka, jalapeño, grön chili, vitlök": "80’ernes indbagte klassiker, bare åben. Cremet ost, røget skinke, jalapeño, grøn chili, hvidløg"
  },
  "pl": {
   "December 2026": "Grudzień 2026",
@@ -319,7 +333,14 @@
   "Pays d'Auge, Normandie. Bakat äpple, kanel och ek.": "Pays d'Auge, Normandia. Pieczone jabłko, cynamon i dąb.",
   "Bourbon & amerikansk whiskey": "Bourbon i whiskey amerykańska",
   "Pris per cl": "Cena za 1 cl",
-  "Calvados": "Calvados"
+  "Calvados": "Calvados",
+  "Skogschampinjoner, prosciutto crudo": "Grzyby leśne, prosciutto crudo",
+  "Chèvre, päron, valnötter, honung, fikon, rucola": "Kozi ser, gruszka, orzechy włoskie, miód, figi, rukola",
+  "Skogschampinjoner, friterad grönkål, tryffelkräm, syltlök. Utan / med salami.": "Grzyby leśne, smażony jarmuż, krem truflowy, marynowane cebulki perłowe. Bez / z salami.",
+  "Rökt skinka": "Wędzona szynka",
+  "Bresaola, palsternackskräm, kapris, rostade hasselnötter, rucola, Grana Padano, citron": "Bresaola, krem z pasternaku, kapary, prażone orzechy laskowe, rukola, Grana Padano, cytryna",
+  "Januari 2027": "Styczeń 2027",
+  "80-talets inbakade klassiker, fast öppen. Gräddost, rökt skinka, jalapeño, grön chili, vitlök": "Zawijany klasyk z lat 80., tym razem otwarty. Ser śmietankowy, wędzona szynka, jalapeño, zielone chili, czosnek"
  },
  "lt": {
   "December 2026": "2026 m. gruodis",
@@ -426,6 +447,13 @@
   "Pays d'Auge, Normandie. Bakat äpple, kanel och ek.": "Pays d'Auge, Normandija. Keptas obuolys, cinamonas ir ąžuolas.",
   "Bourbon & amerikansk whiskey": "Burbonas ir amerikietiškas viskis",
   "Pris per cl": "Kaina už 1 cl",
-  "Calvados": "Kalvadosas"
+  "Calvados": "Kalvadosas",
+  "Skogschampinjoner, prosciutto crudo": "Miško grybai, prosciutto crudo",
+  "Chèvre, päron, valnötter, honung, fikon, rucola": "Ožkos sūris, kriaušė, graikiniai riešutai, medus, figos, gražgarstės",
+  "Skogschampinjoner, friterad grönkål, tryffelkräm, syltlök. Utan / med salami.": "Miško grybai, traškūs lapiniai kopūstai, triufelių kremas, marinuoti svogūnėliai. Be / su saliamiu.",
+  "Rökt skinka": "Rūkytas kumpis",
+  "Bresaola, palsternackskräm, kapris, rostade hasselnötter, rucola, Grana Padano, citron": "Bresaola, pastarnokų kremas, kaparėliai, skrudinti lazdynų riešutai, gražgarstės, Grana Padano, citrina",
+  "Januari 2027": "2027 m. sausis",
+  "80-talets inbakade klassiker, fast öppen. Gräddost, rökt skinka, jalapeño, grön chili, vitlök": "9-ojo dešimtmečio užlenkta klasika, tik atvira. Grietinėlės sūris, rūkytas kumpis, jalapeño, žalioji čili, česnakas"
  }
 }

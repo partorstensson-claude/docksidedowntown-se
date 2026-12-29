@@ -18,12 +18,12 @@
  "sister_url": "https://docksidevagga.se",
  "ga_id": "G-M24EDD5YHS",
  "menu_month": {
-  "sv": "December 2026",
-  "en": "December 2026"
+  "sv": "Januari 2027",
+  "en": "January 2027"
  },
  "drinks_updated": {
-  "sv": "December 2026",
-  "en": "December 2026"
+  "sv": "Januari 2027",
+  "en": "January 2027"
  },
  "hours": [
   {
@@ -114,10 +114,16 @@
      "en": "Grana Padano, basil, Pecorino"
     },
     {
+     "name": "Vesuvio",
+     "price": "179",
+     "sv": "Rökt skinka",
+     "en": "Smoked ham"
+    },
+    {
      "name": "Capricciosa",
      "price": "189",
-     "sv": "Skogschampinjoner, prosciutto cotto",
-     "en": "Wild mushrooms, prosciutto cotto"
+     "sv": "Skogschampinjoner, prosciutto crudo",
+     "en": "Wild mushrooms, prosciutto crudo"
     },
     {
      "name": "Diavola",
@@ -126,22 +132,28 @@
      "en": "Pepperoni, salami, nduja, green chili"
     },
     {
+     "name": "Öppen sopsäck",
+     "price": "189",
+     "sv": "80-talets inbakade klassiker, fast öppen. Gräddost, rökt skinka, jalapeño, grön chili, vitlök",
+     "en": "The folded 1980s classic, served open. Creamy cheese, smoked ham, jalapeño, green chili, garlic"
+    },
+    {
      "name": "Gamberi",
      "price": "229",
      "sv": "Scampi, vitlök, chili, rucola, pesto",
      "en": "Scampi, garlic, chili, rocket, pesto"
     },
     {
-     "name": "Manzo",
-     "price": "239",
-     "sv": "Oxfilé, paprika, rödlök, parmesan",
-     "en": "Beef tenderloin, bell pepper, red onion, parmesan"
-    },
-    {
      "name": "Burrata",
      "price": "229",
      "sv": "Burrata, cocktailtomater, gremolata, prosciutto crudo, rucola, Pecorino",
      "en": "Burrata, cherry tomatoes, gremolata, prosciutto crudo, rocket, Pecorino"
+    },
+    {
+     "name": "La Valtellina",
+     "price": "229",
+     "sv": "Bresaola, palsternackskräm, kapris, rostade hasselnötter, rucola, Grana Padano, citron",
+     "en": "Bresaola, parsnip cream, capers, roasted hazelnuts, rocket, Grana Padano, lemon"
     }
    ]
   },
@@ -165,14 +177,14 @@
     {
      "name": "Fiche e Miele",
      "price": "189",
-     "sv": "Chèvre, valnötter, honung, fikon, rucola",
-     "en": "Goat's cheese, walnuts, honey, figs, rocket"
+     "sv": "Chèvre, päron, valnötter, honung, fikon, rucola",
+     "en": "Goat's cheese, pear, walnuts, honey, figs, rocket"
     },
     {
      "name": "Bianco Funghi",
      "price": "189 / 219",
-     "sv": "Skogschampinjoner, friterad grönkål, tryffelkräm, picklad rödlök. Utan / med salami.",
-     "en": "Wild mushrooms, crispy kale, truffle cream, pickled red onion. Without / with salami."
+     "sv": "Skogschampinjoner, friterad grönkål, tryffelkräm, syltlök. Utan / med salami.",
+     "en": "Wild mushrooms, crispy kale, truffle cream, pickled pearl onions. Without / with salami."
     },
     {
      "name": "Mortadella e Pistacchio",
