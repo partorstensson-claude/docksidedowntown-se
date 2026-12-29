@@ -93,7 +93,7 @@
     else if(h.indexOf('google.com/maps')>-1) track('vagbeskrivning',l);
     else if(h.indexOf('foodplanet')>-1) track('bestall_foodplanet',l);
   });
-  var H=[["Wednesday", "17:00", "22:00"], ["Thursday", "17:00", "20:00"], ["Friday", "15:00", "22:00"], ["Saturday", "12:00", "22:00"], ["Sunday", "12:00", "16:00"]];
+  var H=[["Wednesday", "17:00", "22:00"], ["Thursday", "17:00", "22:00"], ["Friday", "15:00", "22:00"], ["Saturday", "12:00", "22:00"], ["Sunday", "12:00", "16:00"]];
   try{var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Stockholm'})),d=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][now.getDay()],m=now.getHours()*60+now.getMinutes();
   var open=H.some(function(h){if(h[0]!==d)return false;var o=h[1].split(':'),c=h[2].split(':');return m>=o[0]*60+ +o[1]&&m<c[0]*60+ +c[1]-15});
   document.querySelectorAll('.fp-open').forEach(function(a){a.hidden=!open});document.querySelectorAll('.fp-closed').forEach(function(a){a.hidden=open});}catch(e){}
