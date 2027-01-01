@@ -110,8 +110,8 @@
     {
      "name": "Margherita",
      "price": "169",
-     "sv": "Grana Padano, basilika, Pecorino",
-     "en": "Grana Padano, basil, Pecorino"
+     "sv": "Cocktailtomater, Grana Padano, basilika, Pecorino",
+     "en": "Cherry tomatoes, Grana Padano, basil, Pecorino"
     },
     {
      "name": "Vesuvio",
@@ -128,8 +128,8 @@
     {
      "name": "Diavola",
      "price": "189",
-     "sv": "Pepperoni, salami, nduja, grön chili",
-     "en": "Pepperoni, salami, nduja, green chili"
+     "sv": "Pepperoni, salami, nduja, cocktailtomater, grön chili",
+     "en": "Pepperoni, salami, nduja, cherry tomatoes, green chili"
     },
     {
      "name": "Öppen sopsäck",
